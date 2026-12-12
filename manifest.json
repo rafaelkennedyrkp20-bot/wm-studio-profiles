@@ -1,0 +1,3339 @@
+{
+  "schema_version": 1,
+  "repo": "rafaelkennedyrkp20-bot/wm-studio-profiles",
+  "app_version": "1.0.11",
+  "min_app_version": "1.0.0",
+  "generated_at": "2026-12-12T19:39:20Z",
+  "revision": "a4f930969d672973",
+  "profile_count": 256,
+  "profiles": [
+    {
+      "id": "af4d6eab-8db3-43d1-873a-5c0c5dc23810",
+      "name": "Adulti · adulti blue floating text",
+      "updated_at": "2026-11-15T19:36:06Z",
+      "dimensions": [
+        212,
+        104
+      ],
+      "watermark_sha256": "0e69b4eaa248a10a46334052714bb9221ce3b3aba58d135d1b340daf36493aad",
+      "asset_sha256": "fc40e92a7a3a737f6d30b6327f26176731988d2f23eab3776c688fd1ab6fc723",
+      "profile_sha256": "fcfc7eb380d8cbda58789e6f83646aea32e7fe3d2c6514fa2eed6cc89d2fd614",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "2a9c2301-86c7-44d2-b7d4-8895865b831e",
+      "name": "Adulti · adulti gross gradient big",
+      "updated_at": "2026-11-15T19:36:06Z",
+      "dimensions": [
+        1080,
+        1055
+      ],
+      "watermark_sha256": "fa079e54db56621a969192e4ca0b0c612cc271a40d651a34fecfe43d545838dd",
+      "asset_sha256": "03e79de96bd97294ab4afae9a6ddd9586c90b277da0ca5c20250b75d5a867bbd",
+      "profile_sha256": "b0dfb355370b3c646d18f310401ff1b050bcabafbb264370e737b87a08704144",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "89cefcc6-57e0-4037-9411-71c9d7e09684",
+      "name": "Adulti · adulti red floating text",
+      "updated_at": "2026-11-15T19:36:06Z",
+      "dimensions": [
+        212,
+        104
+      ],
+      "watermark_sha256": "7a6e2a950ccd611636dee03f96bb7d796a7fbbe210a4f4a13bce788ef04c4aff",
+      "asset_sha256": "cbe4ba6ec602d619a84216899386439d744c4f85b8072bebe384f93c611023aa",
+      "profile_sha256": "abb98850ffffb4187a81a814a67d7cf44648e72c2e6048e32616f883f4112949",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "315d7534-0285-4543-a558-e52ae77622ab",
+      "name": "Adulti · adulti small gradient 720",
+      "updated_at": "2026-11-15T19:36:06Z",
+      "dimensions": [
+        720,
+        714
+      ],
+      "watermark_sha256": "4b9959a49a3f8299ed8d8f36bbd707f8563e175a6075eb09dcfb63359e957bd9",
+      "asset_sha256": "5781d3f401402896dedfe1aeaaecf495ddec16d4e224e4e21fe6ef3cecf66a2f",
+      "profile_sha256": "f534a2e1fb0301317695e8e3c0e6824045b11422e22ecbb6cae570fe07147e71",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "e32bd46c-c3b6-4984-b8ea-3262f9227ec4",
+      "name": "Adulti · adulti small gradient 800",
+      "updated_at": "2026-11-15T19:36:06Z",
+      "dimensions": [
+        800,
+        548
+      ],
+      "watermark_sha256": "2082044b1c1402758ea278dde660503d9b33fde887f240723c09b32dab4f03d2",
+      "asset_sha256": "792ac0f63d6225d5309c52c5073fc246eb78576e49147862f98f71bfde9b3fda",
+      "profile_sha256": "6a5fb3e9820eff4b65b7ab5a3fbfcbaf99d2067c534843fffab8fa1d62efe76a",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "c099bcc2-2ad8-433b-9b70-aa74f28a09fd",
+      "name": "Adulti · adulti text",
+      "updated_at": "2026-11-15T19:36:06Z",
+      "dimensions": [
+        720,
+        548
+      ],
+      "watermark_sha256": "933da6149597fd215373e73a37ad825831edd09c24b3c9901d69e8c1adcf16d3",
+      "asset_sha256": "acc31ef9e006ebd40e8d019f901861eab9ca0109a62631fa81c4239a4432adbe",
+      "profile_sha256": "55891474d89ec2e3ea5c514427ffc6885a0db6df7f71d564e6dbad6ac0021603",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "fe3ba0fb-81a6-4706-8057-7e0c1b7b255d",
+      "name": "Adulti · adulti text cloud 720",
+      "updated_at": "2026-11-15T19:36:06Z",
+      "dimensions": [
+        720,
+        637
+      ],
+      "watermark_sha256": "1addd2e5aac9801c672d4cedb1a60431ede870aaf7670f464efea2b41b3d8104",
+      "asset_sha256": "8c179060db299370a37f3246c93f57086a3d26af485fc573c9ba8c297730e06a",
+      "profile_sha256": "ecaa142344200d5dc288863546ee6f7be0e4e3dd88e3bde302574bac0db0dcf3",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "858f2be2-75c3-4c1c-a6f5-78b6db4889bb",
+      "name": "Adulti · adulti text cloud 800",
+      "updated_at": "2026-11-15T19:36:06Z",
+      "dimensions": [
+        800,
+        536
+      ],
+      "watermark_sha256": "16781e22b5c5979965d65be760a9e30b67c67c24ba7897bb2721e6a2eff429a4",
+      "asset_sha256": "1270f57d959f52daf56f2e9d9fe8375e3d9810b67aee25321e5f262a9985408b",
+      "profile_sha256": "edbb57be01debe47c37a2a0ad52f174a3a100647e5f1f0eb1a8715ccdad51900",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "3f83e14b-8e2b-4986-b9a0-923ac5547321",
+      "name": "Adulti · adulti02",
+      "updated_at": "2026-11-15T19:36:06Z",
+      "dimensions": [
+        460,
+        412
+      ],
+      "watermark_sha256": "deba1021d6adefee2458c3686fed513a4d28997347789ff8727ad15fafccb2cf",
+      "asset_sha256": "a196b1029d79692db81c56a44640443ffb0c711f539ba894307d5680cd4e6cc6",
+      "profile_sha256": "cc5e9d870492fe6cc161ad6a872babdfc123e973ffd826aad662aaf8c79dba77",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "da3b14ea-dc99-4da2-9731-ca88bc6dbad0",
+      "name": "Adulti · ak2vod",
+      "updated_at": "2026-11-15T19:36:06Z",
+      "dimensions": [
+        390,
+        122
+      ],
+      "watermark_sha256": "cb2c1ea91864a3de6b026f1c0620b639bf8379d17d9dfcb06c53c71fe236e537",
+      "asset_sha256": "e021e12fb8fd1997d61605b5bb156d9540d9eef5a8a3e5f88d38fec6953487cf",
+      "profile_sha256": "2e4858a8ae50bf9331c48f894efb6ba2a78c374b22bea07c7487ccc78ec2642d",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "7f770aba-7634-4824-b526-c7bb8d1041e6",
+      "name": "Adulti · ak2vod 720",
+      "updated_at": "2026-11-15T19:36:06Z",
+      "dimensions": [
+        252,
+        79
+      ],
+      "watermark_sha256": "e05c6dbdd7a2722df7b0ef562eca70cc8b3b06b9f5e7b967e1ca162417783039",
+      "asset_sha256": "5e439ed5d36a80804eae424e890ad00213e352879a5132e1e5ba165fb74261e7",
+      "profile_sha256": "ef14a34a955279434cc628b1a7db6168254b5a4bce48f81c77b2c77cabc2a40f",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "a0a8f7d0-22c2-4ed8-bf63-c4dac87e68dc",
+      "name": "Agit · agit webtoon 598",
+      "updated_at": "2026-11-15T19:36:07Z",
+      "dimensions": [
+        213,
+        211
+      ],
+      "watermark_sha256": "f4972b04fad3b3973847d55c87056859be9b9edf5a72c4a4d0493285fe6abf88",
+      "asset_sha256": "6437b006129806c6261e35424f77a9346f42810678138a2c58614f5176d8d7ff",
+      "profile_sha256": "8437d281199de9d032bba74c0bdba0320a1a958dac8ab3ea043264b7e79fd4c0",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "0d85282f-7cf2-428a-a553-146b60c5244d",
+      "name": "Agit · agit webtoon 690",
+      "updated_at": "2026-11-15T19:36:07Z",
+      "dimensions": [
+        240,
+        240
+      ],
+      "watermark_sha256": "2a8d74d5131147a1103570ff39917497673d0f35078ea9c776f83ab9d9a7d7e3",
+      "asset_sha256": "eb004431178d1d0a76b375c573979b7cd2b22e8d488e56cc501bba1153d61ffd",
+      "profile_sha256": "f54627f6ec24792b9bf2532b304613ce2bbc68a9926fe22bbccb89e5a713c472",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "ac22a057-a689-4da9-88e0-4ed847722df3",
+      "name": "Agit · agit webtoon 720",
+      "updated_at": "2026-11-15T19:36:07Z",
+      "dimensions": [
+        219,
+        214
+      ],
+      "watermark_sha256": "d53697cf92b8a97362b2ca58056d50d81200006dba404842cafc759c8fda495b",
+      "asset_sha256": "ab497194c6ad7b52ea45f14fd7625102535984f85d34867306b7d25e779ef53f",
+      "profile_sha256": "e59ee1255f07d7daeacd49a7d9ae2ae337cb315a114052b4b6d3f9648d25b035",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "41fdcb22-7768-4710-9c0a-23add86c96fc",
+      "name": "Agit · AgitWM 1080",
+      "updated_at": "2026-11-15T19:36:07Z",
+      "dimensions": [
+        364,
+        359
+      ],
+      "watermark_sha256": "b68d217e1ccee1a41dc69ff4c2ac6b1e7b709e48145bae92d5900177381ebd75",
+      "asset_sha256": "135822dc8ebac81b2bdd0c7139283f3fd6acd752000e8a85718dc98e91f22503",
+      "profile_sha256": "a69d5808fc97ecd2ff5f83f4264dfe6e8ba10f364d39c4077e342238b5937d46",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "8f6d7857-b44d-4660-abfe-3639f41e7289",
+      "name": "Agit · toonbook 597",
+      "updated_at": "2026-11-15T19:36:07Z",
+      "dimensions": [
+        138,
+        82
+      ],
+      "watermark_sha256": "24c2c06a81a683457988388f49b6bc5db135255a4fd8fe06ee41a3d2c5ef7131",
+      "asset_sha256": "d672ae9b37a352a064f5bf9d58ec20394a74b9c4ab54ded3d5b6a21ac8c88134",
+      "profile_sha256": "b1421207752bd7854175ceafadce3fc1b324175a8abdaa3ea04cabe23526174e",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "e0a127b1-82db-4c7c-b2f4-6f0bd235e047",
+      "name": "Agit · toonbook 720",
+      "updated_at": "2026-11-15T19:36:07Z",
+      "dimensions": [
+        230,
+        93
+      ],
+      "watermark_sha256": "ee2f27d0524a3935c2adda0e43a3ac0d5edc8de0555232dfd8646e342a538597",
+      "asset_sha256": "c733056f7613946fe81292e49e22e19b31bed636295a635f46ff61a14f4f3803",
+      "profile_sha256": "4fa8bf19befa6c7672b7fb12e1582bfc8ddf6db165779f5b5ba473126b434557",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "a95faf14-6b87-417f-a051-52ca3871c674",
+      "name": "Agit · toonbook small 720",
+      "updated_at": "2026-11-15T19:36:07Z",
+      "dimensions": [
+        175,
+        93
+      ],
+      "watermark_sha256": "91995744a02a597b3bf25162fe98b4b86174fe215b9eac4e12e9dba1688aebba",
+      "asset_sha256": "9fd5f020441e3db20dd7e926f1f448343f1208c159909f8f7c27066fb63b5a44",
+      "profile_sha256": "bc16a97c93d96ae627f7c18cb37d7bf61922dceb43ddb0238d0f713b802c61b6",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "e54676b7-edca-4913-99a4-6bac7812df7c",
+      "name": "Agit · webtooninfo large",
+      "updated_at": "2026-11-15T19:36:07Z",
+      "dimensions": [
+        296,
+        127
+      ],
+      "watermark_sha256": "a769e08ea348a12bf053eabf22b81c19b162b0a5bd2e8bdbfb4c3d01564dcf58",
+      "asset_sha256": "f798303bee39ff35c7ee8fac03e8b5cb44c6e2e473050b1ceb2e61ddbdbdd4cf",
+      "profile_sha256": "052ff8111da9db72a6b7e1afeb91676340bcaade680f3162039666eb959ac858",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "55adfa05-d51f-404e-bb2e-3d68b1d8b601",
+      "name": "Agit · webtooninfo small",
+      "updated_at": "2026-11-15T19:36:07Z",
+      "dimensions": [
+        280,
+        49
+      ],
+      "watermark_sha256": "609daf7598daf9a4ed4c061048cfd07200184156caadd0291137628bbfbc6eb0",
+      "asset_sha256": "e628e3a4498139611e193ab4fefdf89577db84250159cdb631e46a2590de5f6f",
+      "profile_sha256": "e1616d2151ea9535188ca216e2769b9cff189d56b7e81fc1d1b2744fcf13c48b",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "f625e445-3e28-4967-941c-9263ac8e8647",
+      "name": "Agit · webtooninfo small-1",
+      "updated_at": "2026-11-15T19:36:07Z",
+      "dimensions": [
+        194,
+        30
+      ],
+      "watermark_sha256": "5d6ac274d48f82a534ba4995351c94d2c5fcda42024aae72dd15c2e9d853630b",
+      "asset_sha256": "72ea8dcb6984e1fd0f88c754f7ae95749b2fc9d600bdffcd61c772ffec11897b",
+      "profile_sha256": "b06c77c1dbeedd3ee751eba0158948ce3276067e3c174b2c780b646e009de37b",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "f590e0b1-7a4a-4afc-85da-a3a6a101b17c",
+      "name": "Agit · webtooninfo.com wm",
+      "updated_at": "2026-11-15T19:36:07Z",
+      "dimensions": [
+        252,
+        102
+      ],
+      "watermark_sha256": "2c76e786e0083a80272b113e4d176ed8e39527af6702d8a2f04ec269b86bab62",
+      "asset_sha256": "3c56dad0b8d7d0df6fafa3000a33917def49791a3b4120dfca50a73d4892deb7",
+      "profile_sha256": "ba37ab5a5abc95422ba001d9eb9c37d2e005be8c36886ee79450b25d97698731",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "c44c158e-3190-4372-84e9-6270ba0acbcb",
+      "name": "Hodu · bamco and hodu beating up the competition",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        720,
+        536
+      ],
+      "watermark_sha256": "414b73ddc821ed88fc7e7f80797f7a9265bf2ecd8f31fa593615d6558d5031ab",
+      "asset_sha256": "f081b4c09996d996ed83f11fb0e6f976a592b6726703cb2216b9cc3bf8848c5a",
+      "profile_sha256": "9ad6f5846371766dc5b243d0473a625bdf965f25aed61a38b9e14846040b6bc4",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "b91dff07-ac1a-4fa9-8a57-634c4092648e",
+      "name": "Hodu · bamco and hodu having a ball",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        720,
+        471
+      ],
+      "watermark_sha256": "c54ee354db875796b528df74272f5ca0bd6208a58e8b3cd2a4d4c6622e029d92",
+      "asset_sha256": "7ea302993060b336c61473ceb7cef9ba77981756a7146db1397384ab48fb7f5c",
+      "profile_sha256": "aa11dd277046a3ea7b74ac1591ca428d4e5c4a9b16e0d366995b8deea3235708",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "54e999a6-5212-4782-a393-6aa5f311687e",
+      "name": "Hodu · duri3",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        495,
+        135
+      ],
+      "watermark_sha256": "cd719ff1d4a2e804e2be2e146b25ecaea3fb209cfa728f1972a9f592dbc56ffc",
+      "asset_sha256": "13ff2511e4b3825ed8c76717f49f55f1079ef2be12d433698074d59093c980d6",
+      "profile_sha256": "050824fa12100c08901e791fe076a7de7867bb36c108e2227c25c0d1845bcc1b",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "c4025dae-478e-485c-bbfa-45d9fe7f3b88",
+      "name": "Hodu · duri3 hodu small text",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        280,
+        30
+      ],
+      "watermark_sha256": "259dbde7e93c08bdf353711b81f5e252c260d9d04d47fbe79e55a406a3cd4210",
+      "asset_sha256": "0f897ff72544a99fedd8422bb7422bb93f904409190e6926219955166c1ad52f",
+      "profile_sha256": "1a433242c57c0c874537d509d8eff10378437b4d909e945a5f462c36ae2ae587",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "be67a62d-c078-4855-b180-890232e71564",
+      "name": "Hodu · duri3 small text",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        185,
+        39
+      ],
+      "watermark_sha256": "30359b6c1874285aaad78945a29de22f35d5e12059eaa98c119da5f9d9d0341d",
+      "asset_sha256": "856d05f681c8eef0e33a89ba7e09df50b225d43af41360f9cef42b068da469d2",
+      "profile_sha256": "18b278771b6b51cc8de4331a417d597eeb2ae2fa5370a8d79bf30e21893032e7",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "83bc646f-cf12-4fda-8862-2f5b5737318b",
+      "name": "Hodu · hodu",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        414,
+        115
+      ],
+      "watermark_sha256": "fbbf47778bd49adb84a33bee04c77fca953d2116e9bd5a3723514a660cee78cf",
+      "asset_sha256": "8a815c04d20d604985638fe5b1761c5d5da9238a885b801f3ec4f033cee8930f",
+      "profile_sha256": "6b33999c11e6462f57b3e6a77fe3eda8f6ee59cdbdccb77ee014945b8344b61b",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "a0bbbdf4-dcd7-48d5-b124-cf8dceae5c01",
+      "name": "Hodu · hodu big",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        720,
+        151
+      ],
+      "watermark_sha256": "7b1d8d310b25565de131cf8b7aef8c037221958500f2ccced12483cc737f6768",
+      "asset_sha256": "095aed20a3525bd1f5829fdcf446195fc33c7c18d79f056267f240b6bc3c20d8",
+      "profile_sha256": "3ae0341a4872471980d5e89039323a3b1dfba5d67803e562b9887442a9ff709e",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "49fc0b48-5a87-494b-a0e4-f9b1a364854b",
+      "name": "Hodu · hodu excessive",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        498,
+        692
+      ],
+      "watermark_sha256": "82e714eff031df55e508712909ebfc6b51f8f1fb986ddcb7a051af0f7ccedaf8",
+      "asset_sha256": "48cb0b5892199e1dc12b6805a2a8fb555c4f8a009b54db9bdb9fbfd1125f607f",
+      "profile_sha256": "0a73b9e3b6bba64c280b0eb404d0de3f121bfea514903ec9115703eb014d8332",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "b67abe28-c7aa-473b-b6d4-7dde2cd9d3fe",
+      "name": "Hodu · hodu kicking bamtoki",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        720,
+        241
+      ],
+      "watermark_sha256": "8cd185505722eb191b6b5fa42ac590c55b6a20bdcd540f87eb1eef6b8571c544",
+      "asset_sha256": "4e012af33bbfa743aed8237de79fa9ce5a6dd7a2d1a9f52483b9484a6370dbe9",
+      "profile_sha256": "33f52d9eefb522531dd125e3aab4d4bc24ab2badeedcf45f574ff038d1d278e4",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "5042b99b-2bfd-4981-9eec-f15ff8a8d5f4",
+      "name": "Hodu · hodu old large",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        432,
+        133
+      ],
+      "watermark_sha256": "09fe8924f976d8d7e7ab7ca220b78440cb635f58ac16babdb20b3c86f000baa0",
+      "asset_sha256": "dc02a438ceb4304a5a4125aa4562c25e8e4009ab349c16f65402904afb351d2d",
+      "profile_sha256": "31cc4a5ba7edfc240fb6171bb57e8f778bf8efdcdea7c1caff7fb1a1f4141def",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "95315500-8e1f-4fd8-8f89-f2ccbdb01953",
+      "name": "Hodu · hodu reboot 1",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        332,
+        118
+      ],
+      "watermark_sha256": "e5bb98647b26bcdc369bfa937d9909286eb7c3c1d5f0207c70a0d7bd666e1d8c",
+      "asset_sha256": "00bfed4fc9b79c13ea5bd6605f32298362e4605e53f47bba64ba5fdd9ae4890f",
+      "profile_sha256": "ee7e5c2290a153753ce489a8143a2c653b078684cbb3d6b9fe790a322e4fc069",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "05e237b4-7cf2-4e2c-94b3-e5cca546d3b8",
+      "name": "Hodu · hodu reboot 2",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        238,
+        65
+      ],
+      "watermark_sha256": "c11f6708f694db90b85f696196afd1a0e8a59049605538eaafbc865079f05238",
+      "asset_sha256": "6626b8f462583f5641710fdab775f024c634cb5c1bb437d2918d9e1be68846ba",
+      "profile_sha256": "3cf8c698056affe7f0a7766a173356185963cbc95e9c965d378d76225940c901",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "b579f518-0c98-4991-a66d-5bb2229dc9b3",
+      "name": "Hodu · hodu reboot 2024 opaque",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        252,
+        69
+      ],
+      "watermark_sha256": "660b05a1b7eeb8a65281df6cb275cde6b80cf86db5cf79921e7a4686529cf3d9",
+      "asset_sha256": "80c92ddbf22e89971849ea2ce2f42d6417a365fb0f2be1cc8737620e16a6cf70",
+      "profile_sha256": "b754271e43fa82201f4ac47271d982a8ff4623f166b0aa9d0a9176955d5ed806",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "259f323c-7d43-41e6-a7e6-ae933b1cead0",
+      "name": "Hodu · hodu reboot text",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        184,
+        49
+      ],
+      "watermark_sha256": "e9ca2589b93db3d81d4c4ddfc17a1f51ff56e57922dd2175c5a758cf778969c2",
+      "asset_sha256": "39ea911c5896ddcccc7e90a2725509e9714e24b72daefd1a3614d6c2ba589457",
+      "profile_sha256": "e0e976375601c6bf43840645d5e8bef7a261d1ee61df6d4d6199032d74826b20",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "b599d50a-666f-43c2-ba48-3f2d01f55859",
+      "name": "Hodu · hodu small",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        284,
+        76
+      ],
+      "watermark_sha256": "eb8433b4a5c99d8b84ca7305b98112172783b53ee9a5df8e47cdbee273a9cba4",
+      "asset_sha256": "fe2c5fe1d554eb04b4e826221d483239904e657b6d35fddaec393375e81445e3",
+      "profile_sha256": "0fd075718df3a7df41bc72dbe85d40898cf9cef83fbde6fbb4a92830667198c4",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "0b86a42c-c49f-4dd3-b1c0-bb143f21ea91",
+      "name": "Hodu · Hodu Walnut",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        720,
+        104
+      ],
+      "watermark_sha256": "fa2fe509b90ce71100ce466d33f1c3a604cd6b46b85bf82d0b3ee10f79e46f40",
+      "asset_sha256": "dfa23bdc24293d7b43c118376b6ccd3393737f9761ec8190a0af54a8370bc944",
+      "profile_sha256": "776d2c49a4583b6a751dc9b02fc1a14ae1c3edddae47fb0311ef4e12a49be2ce",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "c4c919d1-b672-4b50-9a9a-3cf50169646b",
+      "name": "Hodu · hodu2024color",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        255,
+        78
+      ],
+      "watermark_sha256": "c3dc813194100348cf469f0c78451d397d38eeaf3ca05f91c07ae98c7dfc09fa",
+      "asset_sha256": "112b2173c6ab598f64dfd61aa7122e3ec531d7e8f7a1500a275f70cc5f6f18e4",
+      "profile_sha256": "3f989876531dd76f89ad5f40b829c6edaaaf446e242ef0edcf51b3a77c6ec021",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "bb373b89-b5fe-454e-8f40-cf8600e4940f",
+      "name": "Hodu · hodu2024gray",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        257,
+        78
+      ],
+      "watermark_sha256": "b77a6945f780ce90aefdf56b722a4d5db82ca12687917f736e98f21efaf9d31e",
+      "asset_sha256": "5814929efe7a3c0518a70ac27e9ae06b3b5110fcec6c2cf78d9fc429ba040216",
+      "profile_sha256": "c009ba3cc5a314657582c169768be9c7c76428523ca1898315c63b0a0351cad2",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "2af4040e-6338-40e1-a2b3-1d9e8d90a0e1",
+      "name": "Hodu · hodu2024small-color",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        187,
+        65
+      ],
+      "watermark_sha256": "22d84f47523cbba89cf7e29706af8a7e76ca3ada13ee626d6acb1937e3d27e47",
+      "asset_sha256": "0b3f25b4a646e709d1fb9f8ce7a87ca5cccc3a8ae4492dfcc03693a03590d8c9",
+      "profile_sha256": "10a5fd9627f927e8c6e99db6a5871e675eaaccd6f30d8738b5c8fb380c40a887",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "320cd8e2-1a90-4d26-a897-c3124491174e",
+      "name": "Hodu · hodu2024small-gray",
+      "updated_at": "2026-11-15T19:36:09Z",
+      "dimensions": [
+        185,
+        65
+      ],
+      "watermark_sha256": "7ea28540562960eba699664568c3340b6872296d62f2910e0261ef09a76a4f89",
+      "asset_sha256": "18b15d7860c9cfac1ce2e4da9e63b78df3c36de9a4ac9ada511fd6a20a60f125",
+      "profile_sha256": "295051798e6134d3d34528739cddb44c389e2d8100d662ceaa53a74be0bb0a41",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "e98692a0-56a5-4a14-8edd-9d17222a8847",
+      "name": "MZG · mazinger color 0",
+      "updated_at": "2026-11-15T19:36:10Z",
+      "dimensions": [
+        156,
+        163
+      ],
+      "watermark_sha256": "f5b313a7c3b8a480ec5285ea3067d31652495e15d1f6c44b03d1029211895539",
+      "asset_sha256": "5a9b8121491eb6e5a9c78bcfd2fb0b76286a93c1cfba67ddd671e470696192df",
+      "profile_sha256": "377449b681587e928378ed879b9504a448ef3de20e54dac1e5da5bfee8864e2a",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "15ac9306-9d48-4475-8cd8-55620c665b48",
+      "name": "MZG · mazinger color 1",
+      "updated_at": "2026-11-15T19:36:10Z",
+      "dimensions": [
+        173,
+        191
+      ],
+      "watermark_sha256": "88612610081ab32850b1b1e6050a4034ced3151ccf1d7ee63a384de7eac360e5",
+      "asset_sha256": "eebd4a4e12600db8bb8d51fd603557f3bd07e32a4c0a5005f319f92461fd702d",
+      "profile_sha256": "9fbbf7ef3d428ed7d0a5e4de5b301b4aafd70d68499fe44c4287a705ef190ced",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "066b2378-ba8a-44cc-8da4-779600287bba",
+      "name": "MZG · mazinger color 2",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        160,
+        170
+      ],
+      "watermark_sha256": "050bc095c3f527479bb045ecb8a2a2222fd0a5b0041f3abcf097d970487b20bf",
+      "asset_sha256": "fee1e924389a6cef58384478774b39fcec50357bed5fcf5310e7634697a16b14",
+      "profile_sha256": "52e8fd757c7cd3a941d2d6f8b85632a196111c6bab1752ec31c1a2395b5cc296",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "2b70a8b4-94c1-4400-b5fd-d71d4db1a77a",
+      "name": "MZG · mazinger color 2 small",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        107,
+        111
+      ],
+      "watermark_sha256": "787d7eae01397f2f3f5da36c86bdf3330a5755415898972ed775ea58e6cd42cd",
+      "asset_sha256": "7b0ec8c9bb80a4362c5268032a43e6750414c85fe38bc03367f70c7de04bda9b",
+      "profile_sha256": "a2a5d69d7169f2772fe5f515abcc943bf0efd64446ad7ea3425810f53fc07ec0",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "f6a1ead8-00e6-4000-ad71-0de0118ffa89",
+      "name": "MZG · mazinger color 3",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        162,
+        177
+      ],
+      "watermark_sha256": "3f3f2b1cd2dfaa60175d04ee0a84eb42784ce384a4c42ac00bdb92344f7165e6",
+      "asset_sha256": "3b0ecc11dfb0ffb2b838f54aea357fc3eeec9c4b0fa7bd55e12fea429437b570",
+      "profile_sha256": "13bd265ce0a79aff9621c38c95fde796d090c5d2bd5ebdcfa79dde64a7bc62ec",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "085c58d6-a7a1-40b1-b98f-fa7c03f699ac",
+      "name": "MZG · mazinger gray 1",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        157,
+        170
+      ],
+      "watermark_sha256": "5fe91743658e74373deb874c9e422342247b7db8121bdd7c264c24a9c9437426",
+      "asset_sha256": "620f1695f21e848bc921755a27b4a548fab00a7ce2f65bfba506af8dbfa6ca9e",
+      "profile_sha256": "4e54f22f22d2583a67a465c010e1ec3b9317c2f5ccab3e3fce1c6a82d6b720dd",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "b855f049-8437-4501-ab8f-6f65d3e523ba",
+      "name": "MZG · mazinger gray 2",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        159,
+        170
+      ],
+      "watermark_sha256": "8bd5fbfd21d0f36ba640d531d914a72d2e051a84d2bda62bc3ebdb64bbf3d89b",
+      "asset_sha256": "56aa21d27678cde92a20cf79ad051865ff021a77402e3754df53ec9e0754552a",
+      "profile_sha256": "fb15c16108e482f073fa59b0fe1b57639b0e18ab3d7cfe57e54be420ed638e97",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "bbeef730-e0b8-433d-bc34-af9cc863c3a1",
+      "name": "MZG · mazinger gray 2 small",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        107,
+        111
+      ],
+      "watermark_sha256": "88a215e7704670400967a1906eece38deee49fd829a9931bf6b8da24317b9c1b",
+      "asset_sha256": "da69ee2925b753fe16dae390183321aa9240d5c28cdef8b7fa15027dc54f7635",
+      "profile_sha256": "cd957fc226af4272e70fc11d07c3131bafc25683b59e3c901ae449fa0f938043",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "64066479-d2e0-46f7-8f1f-2e68fd87198f",
+      "name": "MZG · mazinger text",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        154,
+        41
+      ],
+      "watermark_sha256": "15259e21ad63cbeb5bb71fc9b6c821995eeba091406dd93e12d69b66f6cc5a0c",
+      "asset_sha256": "6a1bd54e865e03de8ea2ffc09add8c2adfc0a33cef20845a67a80ec4a993541c",
+      "profile_sha256": "e8c3cbab0d6e63dcdacf8daac170391b7608da993faa1ecfd1c743394c933716",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "4d3a02b4-ebc1-465a-b7b8-8b5cbda5a9c5",
+      "name": "MZG · mazinger text 2",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        233,
+        43
+      ],
+      "watermark_sha256": "7ece836b8da0ece91459964ac4bb7c61fe3698e6d111a1bb355ac2ad8c876996",
+      "asset_sha256": "549bfd41f161ac8651e411a66e0c9dbb6bb787c55cccf6e61654ebb4cfa58f5d",
+      "profile_sha256": "00137a07666258067332eb3ee779f441c00d9e2bb715c1a50649ba62487443cb",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "4d9ad1d1-bc75-465d-af4e-20a50587eb68",
+      "name": "MZG · mzg2023color",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        132,
+        142
+      ],
+      "watermark_sha256": "ee8c6fc363fafa68d083cb6ee17dbf88089e555518a01b2bc2400cdc7a6dfbd9",
+      "asset_sha256": "82e53c16e675edc86b1b4001c09dff322fb36e0fa612c207f17701ecde6aaf2c",
+      "profile_sha256": "a1155e3e5157e38e90c1d5728e0b8dae25833e967a624fb542f1b205eb6d74ab",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "42431cf6-dde7-423f-b92b-0ff022dd0d4c",
+      "name": "MZG · mzg2023gray",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        131,
+        142
+      ],
+      "watermark_sha256": "f6de463e12b5570078bf7ab61002c2ba6f9f4106e5f6c05497b954c0a8ff6094",
+      "asset_sha256": "859a2d1a1a6fb1bea9a646ae84a212531b56c5c75b3f04cca99706103ea0c719",
+      "profile_sha256": "4972aea840f7e7b68f37a1f3a98816ff2daf46605134244df8214cfd680c630b",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "9e3e661f-e2d3-45c0-bfce-8538fb7e0953",
+      "name": "MZG · mzg2023smallcolor",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        106,
+        115
+      ],
+      "watermark_sha256": "dfc0f35f53c972b0fb2d5bca29ead398b564e9bd7127e11ed4edb71afcbd909a",
+      "asset_sha256": "5cc41169253e5140eaf4b6005a7551add109199c99927f74b9a132a6bb0a09f4",
+      "profile_sha256": "948c6cf81d50ad80270dead123035e79a2c1eb0d20d530e3f4220be314ca1023",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "36991b56-8e71-4861-9c2a-0684c013772c",
+      "name": "MZG · mzg2023smallgray",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        109,
+        115
+      ],
+      "watermark_sha256": "591d4a72995264afcff1c2f0ec846555db0b2409d5c041ed3da596936ee8208f",
+      "asset_sha256": "cd781cd27894120dbbaafd474bf9c2f330527ecc46757ce986f729ad26a2beb0",
+      "profile_sha256": "d2a766455c2091d40fd9263d5c7b78c2ba8451e27f8d6929e27f8cb4249e9123",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "82351d3a-6c19-4d6a-94f7-a6fea9aeb1fb",
+      "name": "MZG · mzg2024orange-color",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        261,
+        102
+      ],
+      "watermark_sha256": "802e456342c20772e9ec044cc333c2c1687cc68402493e1b50f4c106f1692a69",
+      "asset_sha256": "428cae979879607c85b9a68cf7995c24d24b31c84d341a36c5037aec6fd042d9",
+      "profile_sha256": "8b04744e6f7dc88b9c6f70f1782f46d50bfbe1b3d5ee073b4c0d57610f3e34a4",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "2fe16ba0-3b6e-4ec4-9d76-03c7af32e02f",
+      "name": "MZG · mzg2024orange-gray",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        263,
+        101
+      ],
+      "watermark_sha256": "6857ede59d995a463fad52a682292bb9b906c03c90444ba916fc3b07fb386b6a",
+      "asset_sha256": "9639a4857bdc36ebd632ec5d681b523d8b1db007c52cccb66b2196fac06dd304",
+      "profile_sha256": "eab7445b493298c75fad22233febc4dda9e01c8d5979d90c9c74fb95d15232ff",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "b02d376f-de56-4726-b6d5-624112166f6a",
+      "name": "MZG · mzg2024purple-color",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        253,
+        84
+      ],
+      "watermark_sha256": "bfd46cbd90ea854729d5ff026a61c43be5538b41a7d0a623235182f5ad11caf8",
+      "asset_sha256": "b0f68af7774dc067fc890dbbb45f2877b6d56dda4815c732ac92bdddceeb7c3a",
+      "profile_sha256": "2d1c66a8c6c6081b6d3684e79f94216ee35244722f380c09a1ba5e1e862eb37f",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "13bf2914-807a-4da0-a79a-cc93791d865b",
+      "name": "MZG · mzg2024purple-gray",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        255,
+        84
+      ],
+      "watermark_sha256": "476d47076e2a437b0bf37c65528a8d977bc00f71c4fc520afc9f5eb36869629a",
+      "asset_sha256": "47ba63038152253e8e02b6c04612dbf63a2dccc72c2ae6069a777c1d3676c474",
+      "profile_sha256": "3d73cbb009e8e8346a7f59082fd96e33d035c6c239c5fe78c76a79e0b39f40f7",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "f7d5581b-767d-4247-a326-2cf6581fe582",
+      "name": "MZG · mzg2024purple-mixed",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        263,
+        101
+      ],
+      "watermark_sha256": "6003b9ae229b7eb31324f05026ae3a7876b5b016c59870cf3a09761d2f8f28b2",
+      "asset_sha256": "95321ef0e483b5b0f061480debb5b5b034302d57b4c192b3640e78689515b0d4",
+      "profile_sha256": "fd761f60cdc70cf139029c472434081b6cb8d8f9e99d8b5920a978d06a71a651",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "7007bf93-ac58-4578-8feb-85d7371429a5",
+      "name": "MZG · mzg2024small-color",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        186,
+        76
+      ],
+      "watermark_sha256": "34196a36e1bca7ba5a915aa74ef615b2fb9c92740214d9255b956ac5f1dc6226",
+      "asset_sha256": "0251cd0ec4cbd96daf2742193a9b662b60bcc8664edad03b94b3f41588e5c5ec",
+      "profile_sha256": "4588626382583726b0e041e52478e12609438062b62a9d0cd3cbe94c8534ca75",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "754ea3e5-6065-41b7-b8ac-62b7653e68cf",
+      "name": "MZG · mzg2024small-gray",
+      "updated_at": "2026-11-15T19:36:11Z",
+      "dimensions": [
+        186,
+        76
+      ],
+      "watermark_sha256": "e405083e1e8e6387821a55bd23cf7df520532f09ac536c282ca046dcddde52a5",
+      "asset_sha256": "a29b0991707c2c0f5f9dd5d6c96c81b404d4758fa378b8dbbab20a7474de1c15",
+      "profile_sha256": "2b7323512f8434013645d5587c1619f6e5f63e70affd25477c47818d58ed03cc",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "87b94eb1-0335-4243-b8f7-bd6ba939ac5c",
+      "name": "Newtoki · 1Greyscale Newtoki 319",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        720,
+        225
+      ],
+      "watermark_sha256": "393cde21f558d52531823d2efbd8e9c9f8ab9e7c742776a4ccae2658517a7cf2",
+      "asset_sha256": "a3c886328b579499da5533dffd0f5e388e4b3192c6f9a7d6c7fb143fce8b9340",
+      "profile_sha256": "e878d7576bb306ad6915b8955a32c5226dd3a44773f36650cf1c5a9e280a3d51",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "d3c286a0-b83c-49db-bdb7-4342142e1a96",
+      "name": "Newtoki · 321-color",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        716,
+        188
+      ],
+      "watermark_sha256": "4781c62ae6462647a769b063f1ea1817dd3e37c8856956b41b3bcfc0d1ef4598",
+      "asset_sha256": "e5f858a7b3a2c031cc12fccbd92eeb321a7954e1ac99ec6eaa53d3e662398e05",
+      "profile_sha256": "028ccfc8dd4420d86be105136d43b54e4abe5119c7e8e0d814d7e3ab636d7fb3",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "bc0b9b54-f02f-43ae-b0b5-7f14ed27113e",
+      "name": "Newtoki · 321-Double",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        716,
+        188
+      ],
+      "watermark_sha256": "c721309ae8bb1d9bab7f02d9972bc78f3b75821eb480c83dc099f77a7767a077",
+      "asset_sha256": "cd05998e156227bb7b3de3fae1954c81dbbe5209e868c312e17aeebf03d01cd6",
+      "profile_sha256": "1322b5a5b5ef44eed35599ce8ac6b52ea60e027779f247b359654560a135771c",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "c52646bd-4815-46ef-998e-d3c938bc7f6f",
+      "name": "Newtoki · 321-gracescale",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        141,
+        179
+      ],
+      "watermark_sha256": "bfef3ef26471d11e913ad1a510fdd0c0823a2f769698ce39b1d8c4bf78838bab",
+      "asset_sha256": "6e7283d39f4564a10453166f48e1ff9e01205d14d77db1fc1c5f163000e97467",
+      "profile_sha256": "95b6dbaad198b660a1e99dd629ab8b086ff0c56ef2a8724737d1fbe541f7454a",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "277678c4-5aaa-4ed8-929e-e9ea56958084",
+      "name": "Newtoki · 324-color",
+      "updated_at": "2026-11-15T19:36:02Z",
+      "dimensions": [
+        715,
+        225
+      ],
+      "watermark_sha256": "d8c1f011d4c1956f81ad6a0a8773a484125186b6a60c63f0b13926b0c33b1eae",
+      "asset_sha256": "fd12aa6c6c883cb1c0dadf339dedd011610316dbaa75016394f1855bdc1c819e",
+      "profile_sha256": "2040305a7d7f58885fffdebea0143509a3d994e71064866dd7eb10ba72b9f63c",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "307d0522-27c2-459c-ac46-b5646f820d38",
+      "name": "Newtoki · 324-Normal",
+      "updated_at": "2026-11-15T19:36:02Z",
+      "dimensions": [
+        715,
+        225
+      ],
+      "watermark_sha256": "890d6c7266f506ada188fce7756117adc0126bcd9d50ef3bc9a60bda9ed42378",
+      "asset_sha256": "ebca90a03f0ac3ab1a92b60d01b2bf525de67ded696cb803c1e718e0bab6f6bb",
+      "profile_sha256": "795fd7426ad65c1448038bd6d0e6c912290e1719959c54d7522bb18ac7dcba38",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "60ad2619-e74d-4e62-bcff-a3cc26485c1f",
+      "name": "Newtoki · 325-color",
+      "updated_at": "2026-11-15T19:36:02Z",
+      "dimensions": [
+        715,
+        220
+      ],
+      "watermark_sha256": "2bb5183722a01c1164828210ccc184a91cf87feee8a699680cb3dd867c009346",
+      "asset_sha256": "9df5518cafb34efcb6a0c9a63e8d62f51403b7327b21fea9a7312b4d87057562",
+      "profile_sha256": "b765068b20dbb442c7fca4af93fca4fcfa8e00d81806699b408733664700803b",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "1bf9c6ff-1177-46d3-a8ee-9585be2690ff",
+      "name": "Newtoki · 325-N-FIX",
+      "updated_at": "2026-11-15T19:36:02Z",
+      "dimensions": [
+        684,
+        212
+      ],
+      "watermark_sha256": "abdd42a5b1030bb295cfd4ee318c8b27d49114b265c99e93444e3b990c296ccf",
+      "asset_sha256": "f0e56bd18360a6fe64bda37d4f8b0d571ed0148056853df378e26de89e66a36d",
+      "profile_sha256": "36949e04a6623461512703edb5a0afc7f8dfbde4a39b2e552ce99c22cbd75053",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "d1c49c82-13fe-4ba7-b873-14f2a179dd21",
+      "name": "Newtoki · 325-normal",
+      "updated_at": "2026-11-15T19:36:02Z",
+      "dimensions": [
+        715,
+        220
+      ],
+      "watermark_sha256": "6e68301b010a60f034d2289706a704ce583b528b82d6c858274b989010dac732",
+      "asset_sha256": "11958203a142fc42cb41ae8e51ba1026c50e6745955df681c5d2ed180b5d7d95",
+      "profile_sha256": "3039cc91841b6dfd6cbc41afb666d41b23e7d7c8d7e0b80ff8900d36c7a74ffd",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "64c4cdd8-89cc-4982-9a9e-455efa9d7e99",
+      "name": "Newtoki · 327-Color",
+      "updated_at": "2026-11-15T19:36:02Z",
+      "dimensions": [
+        720,
+        234
+      ],
+      "watermark_sha256": "e64f6777f3570c567a7bc6e8939c57fdd55f6fde06d6fde404697be0e87aa695",
+      "asset_sha256": "1e2ab1c81a4b844a1d1f15fa85c5f3689311f5e8d490c3d6102521e139ed5f83",
+      "profile_sha256": "e037d2544c58c149abb9ac3b056107933105393de7af03a990f661bab9bb3e23",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "32cc008e-e20b-4a7e-8a4d-cc40078ac299",
+      "name": "Newtoki · 327-normal",
+      "updated_at": "2026-11-15T19:36:02Z",
+      "dimensions": [
+        720,
+        234
+      ],
+      "watermark_sha256": "f59ef2101457cca2c06609cbf1a74e9d38ed116d035f8eb48a35c9b1ca871b52",
+      "asset_sha256": "6a0617a7d840f0ac3d959ff6dc1e7131e015d7c94262c0b39008e1ba17e48bf8",
+      "profile_sha256": "99c922678fcea988c49f09d0b20cf9191cac98a3f4fe68a466b342235fd55d03",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "7c042e3c-9612-4678-a9cc-7130a674c1e8",
+      "name": "Newtoki · 328-Newtoki-Color",
+      "updated_at": "2026-11-15T19:36:02Z",
+      "dimensions": [
+        711,
+        288
+      ],
+      "watermark_sha256": "4ad4992e0414a071d3c104f16cd216a0efb020dccd63e051a310a8af1a8d7da5",
+      "asset_sha256": "49aca76cf9a80a52cde3766638af0d66a27b06ec7c915aa7e7b7f8f8095bdcc9",
+      "profile_sha256": "01e600168ceaae30087b4cf966460ff216d1625f3c4bb31df7fbb85ea56da131",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "f231a688-37a2-483d-aeb5-cbf0ef17c577",
+      "name": "Newtoki · 328-Newtoki-Normal",
+      "updated_at": "2026-11-15T19:36:02Z",
+      "dimensions": [
+        711,
+        288
+      ],
+      "watermark_sha256": "d708eb73e8823d759ffb3b6d6ae28ff366c5c5f6b653ae95d2b21a7642343574",
+      "asset_sha256": "deee8a67d5b9a3fa61cc95837a12506cb9f605da0f1159f1a04aeec36090f853",
+      "profile_sha256": "6cae04219c96de62fbc55d31d239baa4aae46fb7c844114ae8fecd0ae92795a6",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "254ae8a9-ecfb-4d0b-a40c-e45e69cacc68",
+      "name": "Newtoki · 329-color",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        715,
+        255
+      ],
+      "watermark_sha256": "a0e38f70f29eab8de6df0df6bac4e86156b219966f85e9eb0344cf4e808d3a6d",
+      "asset_sha256": "a90504e9092ab9801c1bea9c56d310ec1f371182777b98adfe64f4cb4e2463d3",
+      "profile_sha256": "da4c3113e0bb1e33f746889c26cb4851642fbe6c6cdfc485f5d849c6bb645082",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "1a358928-8747-482e-94f1-912783a50ec4",
+      "name": "Newtoki · 329-normal",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        715,
+        255
+      ],
+      "watermark_sha256": "2e049aaab0e5eb6a1d6daaf147b4c70190dfc3dc5488fdb517147efaab154bfb",
+      "asset_sha256": "cd095946fc8def01fab93dc80921eb2aba63f7215a8c244f8d94e391d24efb55",
+      "profile_sha256": "238f5530c4f9222480c82c8dcbd62c9474b2f338d9f51405b109f043188f5fa8",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "e776d3c6-da11-4d2b-ba9f-e8e2488a8738",
+      "name": "Newtoki · 331-color",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        720,
+        241
+      ],
+      "watermark_sha256": "dedf1f91291b1a9dcb59eb8a7966a81b3f3423e3683f825725a169f5007f27b1",
+      "asset_sha256": "3cee09ebbe550070795b15afdd7d3f5d40efb466c8ceac41643439f9c52b7f27",
+      "profile_sha256": "d3b4ebc0f06637327e1a758317fc51094b8fbcccc1a9edff252b4691ff5546dc",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "1447abc7-a4cd-4ced-9c9c-e9297401602e",
+      "name": "Newtoki · 331-normal",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        720,
+        241
+      ],
+      "watermark_sha256": "7ee465fdbf1ae0e1abd7220705088c36f4ed80df7fb70f3635fa0fd0b9a5eda8",
+      "asset_sha256": "53561d0fc9d6bb12d0c407c97db7f8afa4e79b6a7a92a88d8be980180c100945",
+      "profile_sha256": "6e407e1bfc03d3afc423e6cd39bacf4460047fafc1111846ac7c0f5d27777b2e",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "b14c0812-9336-47aa-9d13-fe50631e1b60",
+      "name": "Newtoki · 334--color",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        714,
+        272
+      ],
+      "watermark_sha256": "bdf36761f69f16a2f1036f6c6d2cdb8e3a4e33ed71cc295f69bb0e1894debdc6",
+      "asset_sha256": "e7bda80cb9040205734a7b96870261663ea923ec98d6c0f0879a1e9d4c595935",
+      "profile_sha256": "e8ca114e983d966f04a891925d449c6ff25a2de214c23cc1b1959f270730cab2",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "abff9a60-b805-45ad-b329-d25ffb22c9df",
+      "name": "Newtoki · 334-sex",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        714,
+        272
+      ],
+      "watermark_sha256": "9b85634aacd33845fc9412e035490714d9e1b81c589889cfb4d3c591d4cf21a7",
+      "asset_sha256": "7de7680f217d11784e2e9acd63a1e6badc23b37cb96d20b9e762f686f1d0dd14",
+      "profile_sha256": "ad4af4f7b23c2f9c10f4736ce29fb4f3375a0eccfa2c45a4bfe9d3cf68e3bac4",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "bd4e8af1-821f-4956-bcb2-4189dc392059",
+      "name": "Newtoki · 337-color",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        717,
+        202
+      ],
+      "watermark_sha256": "eebf5c7dfe7d3af8852df7568cc95ae42424775bcc2f2f8da3e00faab3e35e1c",
+      "asset_sha256": "687cc9e10dfe349b8dbccf96ac83f842dc1556e0531b7f41d17faab1d66c09b1",
+      "profile_sha256": "2b4f62ea7216f7938e89b833f2340b0fd8249302616b4462ec63c6e12fa93b6e",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "5021413b-297a-4040-ba1c-b281726fb63a",
+      "name": "Newtoki · 337-normal",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        717,
+        202
+      ],
+      "watermark_sha256": "7db9c3703e80d633715c65ab5e9b8a22edf43bea7bec7d15f2a1890f7ff94bbb",
+      "asset_sha256": "980bb8088c85f54773a73c4b7f3f9ca9525b9040dbfab5d078434febfe85ca22",
+      "profile_sha256": "c7631a30cb4f2a4cac9d02c6052ee7bfb4d29e9780275d1636d768b53f607b7c",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "a6676f38-76c5-4fdd-a6b9-e39370b5dbdd",
+      "name": "Newtoki · Center Colored Newtoki 319",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        720,
+        238
+      ],
+      "watermark_sha256": "b999d0e2f0c12f3dbf06e4e3664dc2ac37a35eb1b36a28318a713f20812e282f",
+      "asset_sha256": "e4136b0e81f2a7b49dce0d1cd0c58929c4d20007ad16f54f93ad9ce4be650558",
+      "profile_sha256": "78da1512284e49dfe2d4ee4aeb8468d3615545c7456f2550053e7d4e61218929",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "80e3f58a-a1a4-4acc-a5de-643fd8227119",
+      "name": "Newtoki · Colar-new-322-invert",
+      "updated_at": "2026-11-15T19:36:02Z",
+      "dimensions": [
+        717,
+        249
+      ],
+      "watermark_sha256": "eeae37731479d078306bf4aaf4def8dc4bcc0d9c856adece041255e4f7eac2c6",
+      "asset_sha256": "6dccc62c41190741a7ca92003b3fdb0b46498f2008ca3f0ef7a13964bcb88f68",
+      "profile_sha256": "9f4262afae0c43e212c7b7a6bcad17d76809dc77f8906f518dd4c95b21e79d6f",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "058f21ad-33c6-4f9b-9b7b-409a4dc48312",
+      "name": "Newtoki · Colar-new-322-normal",
+      "updated_at": "2026-11-15T19:36:02Z",
+      "dimensions": [
+        716,
+        249
+      ],
+      "watermark_sha256": "4f09760aa263830e66fda2b8ccc545189356190c2694d8a7522c0db1c27ffead",
+      "asset_sha256": "708f323bff2dc05af43bbaccc8385e66463a9ed65078fbe8c6047e2f7dd0352c",
+      "profile_sha256": "faf9ad02a321ff3efca87a04914b1de4f66ed044d33e6ace596d51857aba6ff5",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "04c79b4e-7762-423c-b7de-e52af4e5eefb",
+      "name": "Newtoki · Colar-new-322-right-normal",
+      "updated_at": "2026-11-15T19:36:02Z",
+      "dimensions": [
+        717,
+        249
+      ],
+      "watermark_sha256": "9c8c065f6c93a54b586f3c4fdbb80d145027c269c5092abd6b66ba768faa2a2d",
+      "asset_sha256": "47834fc6fb3d3abee67fda63c11b6a640edc868577ebec86f3b3a941fc92b721",
+      "profile_sha256": "75519d1d67bd7e1d31769d6da01fb21a73e76ee36d83cc9358f9d9b00ed93122",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "1a03b979-3413-4469-af66-f12421b6e867",
+      "name": "Newtoki · Color",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        714,
+        273
+      ],
+      "watermark_sha256": "05fcb1ef4d871b7f4ccb8d54414b4646328538537bf784215c7600afd267ec81",
+      "asset_sha256": "bb2a3383e6e60e12410a46dc280630ab465ffee2407f66eaff91bfad00083190",
+      "profile_sha256": "e3fa709684cc9feece54e260eea94d839106d2126e3c258ad0717d46ff22370d",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "3bf85016-b529-4078-8d91-5b00c2407479",
+      "name": "Newtoki · color",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        460,
+        210
+      ],
+      "watermark_sha256": "0ed67de64a0770baefc5b582f153017b41e6565524f0cf1e527bce4dd1170d71",
+      "asset_sha256": "b8d829de5c02c7ccaf735e96d3a268c1ea7ac9f08ad14a32d3a1cdc82487c7e7",
+      "profile_sha256": "f271148050a4ce058790e2d6283256e0ea1f8387c917e61198f1abc2c6c69c5e",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "557c4e95-29db-49e2-bcdd-a02e57cf388e",
+      "name": "Newtoki · Color (2)",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        716,
+        323
+      ],
+      "watermark_sha256": "94c64c6307e880a68190603f026e7df2f480bf544fac148578b3e089be7220c9",
+      "asset_sha256": "6ff1652cf185838c0de2c43e503a7a1043b7232c5ca4c505d62efad9e34209c5",
+      "profile_sha256": "b302225111924a32fe9beb5d0cfc6630e11b6e259a7697ad73fa96ed2f420666",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "0b93d695-0467-403e-a14d-50f2468214c7",
+      "name": "Newtoki · Color (3)",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        268,
+        211
+      ],
+      "watermark_sha256": "01f0fd0b58ac127a439420a0f50af2259c3f2b74722f34483ea0d91e751eaf21",
+      "asset_sha256": "82c6c43fcd7e0814790da26b6ba50b9f7e63ebe2bf3896c8ac383be10fcde6b9",
+      "profile_sha256": "88f5b785e578f7249b79149cf5caeaa5849f3822c070ab928d48537e46a6252c",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "a0ac497b-da40-4e70-89c7-5f861e27ba5b",
+      "name": "Newtoki · Color (4)",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        149,
+        173
+      ],
+      "watermark_sha256": "ecf22d81334270de1555e841cbb316978950181a79fc11baa68282f73257260e",
+      "asset_sha256": "f537d18d7ad6a7bedcc6fed04eda4bdc9f7c552ec968c016ba9ee38e6f9ff06b",
+      "profile_sha256": "b1fad1a7e63ec873559a1cbf58d99429f958b8f54b3df145898441992931c0d4",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "ac924afc-bd53-4e7e-9014-c76854288e61",
+      "name": "Newtoki · Color-340",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        250,
+        218
+      ],
+      "watermark_sha256": "3d909b86248f7e6f898389ba66aeb38b28f87ed5ce91f4623d9ad14c42488435",
+      "asset_sha256": "fef7b018f694245ca9c5a72e5e7c8750a681a5af30dda03f5b3a16053bc90972",
+      "profile_sha256": "2183999a4a819f2216a0992ffdb73dee9402fb8d6d796948bb48bf6fb65ee97b",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "6ee338a6-22d7-4942-bed0-b1f46bb8bb69",
+      "name": "Newtoki · Color-New-toki-326",
+      "updated_at": "2026-11-15T19:36:02Z",
+      "dimensions": [
+        718,
+        205
+      ],
+      "watermark_sha256": "9c1af56830a71e3efb861f9d45cde2369f63692a2c0cba4a17d8b4ce555182bf",
+      "asset_sha256": "574e407bbbb06b2b9d9a8bd45d539fbc1a5207676c46b6df3af02cfca2c5728d",
+      "profile_sha256": "f6e7c3c47a68c62ca5543f622346c1e2ed8c26a5046d20dda0d41b1b716af32f",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "bc16865f-637a-4152-9642-c017ed7b57e5",
+      "name": "Newtoki · Double Newtoki 319",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        720,
+        226
+      ],
+      "watermark_sha256": "250764d105b12fdcf3e4512adbe036b74acf8befaabdffc2ad5d2a15c3f068c7",
+      "asset_sha256": "0a954a4b534e059e7e068d5df884735e4816c3e400ac08313486a400aaeb3395",
+      "profile_sha256": "431cfa31b0b6e7fe8f4133ed98135e3db7a10105b0027d1dd8c4189493bfe986",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "00ef1da2-d883-4bc6-8397-4c1df6245183",
+      "name": "Newtoki · extracted (20)",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        191,
+        188
+      ],
+      "watermark_sha256": "a123e3d4580de053124e0cf21dca3aa9b5b671f17465c9c0e61de9903856b5f3",
+      "asset_sha256": "b20dac5cd4b5372c16c145d48649c741fff5fe9d694e3b230a08dcda658f4b87",
+      "profile_sha256": "d03ecafabe0eae663ee58e9b0422f9ff9be3d4d49e2c0bea14b5e26162b312ce",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "1442a525-6baa-447b-b4fc-7261261d4cfa",
+      "name": "Newtoki · extracted (21)",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        186,
+        188
+      ],
+      "watermark_sha256": "26fe50346bd145d809b117324134eff28bec99e2349a3564ccb0b94b69ad8c56",
+      "asset_sha256": "0750147cda6ae489c4d843bcdba485ee4ee0d316cb4422c0b61b823443d8373f",
+      "profile_sha256": "0a496d292893a1f79aac6c820155d0ddd31f738602b71249e04ffc604a86fa44",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "7de035d9-3c00-4309-b8e0-936e177e35d0",
+      "name": "Newtoki · extracted (3)",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        717,
+        218
+      ],
+      "watermark_sha256": "762aae839ead68724ea221de69bc4e6dfb149d2603c7e2f821ac77f876c51d5d",
+      "asset_sha256": "1704122503d6bba3ff673ae68a3ac384150a7db5a5531ef86484ce8dcea98403",
+      "profile_sha256": "117858aa0dfd29b2e25e14134a020fb75100f9e69b03dc27e27931199fdfc23e",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "86a60395-4de5-4af5-adec-e0f1c658782e",
+      "name": "Newtoki · extracted (4)",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        139,
+        175
+      ],
+      "watermark_sha256": "ad13a66d9951fc039add47842eb5b93fd752d2d869be052108377959b5531bbb",
+      "asset_sha256": "1d8b2ad68ec0ae3752434db60d23752abb9addf4b21d1542bf1f37207cc3706b",
+      "profile_sha256": "febaa1460a155483244208d96833c17422e99257f9f6dc5e76ebc6406438b57c",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "a063f991-3e1b-4dca-8d63-0e1b1b92868c",
+      "name": "Newtoki · extracted (5)",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        144,
+        171
+      ],
+      "watermark_sha256": "a68c8f687b8298261d89bc072ace5926141282aa858b30c30aaf8c5dc64f1073",
+      "asset_sha256": "7414444e0c55975c76233cc15a0e13e6d178399b018f6eca74696e5643b3d28e",
+      "profile_sha256": "67a88e0225f2e942ce7932e185eec5d9d6b68b4cf3f96c36d363f535d87b0e47",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "4a37ac82-416e-4eed-855c-824a559cc576",
+      "name": "Newtoki · extracted 2",
+      "updated_at": "2026-11-15T19:36:02Z",
+      "dimensions": [
+        222,
+        221
+      ],
+      "watermark_sha256": "7220618a832bd136fa49f5cfc5beb6ad20a6380a142cd282dfd5ceff725bb09f",
+      "asset_sha256": "331df2d7e375d2d4b977d924c2a8a87dfecf2376e25a77c4ff5d67c50896f048",
+      "profile_sha256": "483c5a9b69d7b3dd649afb8eb372cf48763e20c8e8ba675a7fb2aaee080722b6",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "48cea9a1-25c6-4621-9d76-6dd7c3d422aa",
+      "name": "Newtoki · extracted 468 Color",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        175,
+        178
+      ],
+      "watermark_sha256": "8c70de0c7497b9423c5d95e3ad439cd60f5b97f16eecaf582cc51088a9e524bf",
+      "asset_sha256": "15aff526a29d68952ccce5ca69c3bf31de61affc4e9d021e47c19966ae09280d",
+      "profile_sha256": "1df576825ad9dfacc596b367238f5d7c6f47e7ca01e5b03bf3928750f251fc8f",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "689a4bc7-083f-4c68-9f9c-2bd797aa7d87",
+      "name": "Newtoki · extracted 468 Gris",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        205,
+        211
+      ],
+      "watermark_sha256": "d12c24df29e817153f6b643547958d7c5698387e7fc7145ca63039c820d55803",
+      "asset_sha256": "aa347dbc89fdff260f582f632242554bf6292868e3ad91fa180b560cc89eb133",
+      "profile_sha256": "cc596a0adf0977a1113a385bcf000b1510f7e64dbd1f2bc40c235ad0ecebdc0a",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "25afc59d-cc06-4a22-9f0b-e039fe2c98c2",
+      "name": "Newtoki · extracted 5",
+      "updated_at": "2026-11-15T19:36:02Z",
+      "dimensions": [
+        201,
+        197
+      ],
+      "watermark_sha256": "f65012d260f478e8027f9c6915d1113440a288e984ed05282efe62a7bf5d4305",
+      "asset_sha256": "43aea52d437336285569cb705d6b61bb7247cde265b686fd276fbaee092d6603",
+      "profile_sha256": "7b2fbeaa902c05048d10e5f280427a0562ff7162ca9f98e530868df59c5a6685",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "9c7b0357-77b4-447d-972a-c5fed9fa3453",
+      "name": "Newtoki · Fix-by-Katsuo",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        196,
+        207
+      ],
+      "watermark_sha256": "e59e226645f1a5bcf393b4723e1ce25eb22cf5e329f5d9f90340a29ffeb819a4",
+      "asset_sha256": "227f49bf5d458d0a958a053eaea93f3d359adebd1812255988ffa71faf2fe106",
+      "profile_sha256": "9a4b2b866556843898df03a6d23ffce33ae7fe6f7417eb4c3b2c1a3d0c9423f1",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "74c03256-84d3-41bb-ae72-e28cc6589216",
+      "name": "Newtoki · New-Color-Fix-by-Katsuo",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        147,
+        178
+      ],
+      "watermark_sha256": "1aa544e2b15afe7b761825a85e94c947310b47574853702e6989621873f6a38c",
+      "asset_sha256": "e20fa9b1dba8ea1c7e37ba88abbe3ad5f34ebe4456776b9db3f16f65cd4e4697",
+      "profile_sha256": "5cfaa780438f53eb83d02a58bd88f98263652a802da0e25e14aea57124e44615",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "e8711568-9911-47c8-8e09-a2804ef90faf",
+      "name": "Newtoki · New-Fix-by-Katsuo",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        147,
+        178
+      ],
+      "watermark_sha256": "365eaeb80e9372bf91aaa7e00124d1f646f03652b90586e59ad28dc8dd60853e",
+      "asset_sha256": "d539ea75bb1d604edc2cd6329263ee8f94c4f9ce9af906d1dc4f809fd82134a7",
+      "profile_sha256": "4b03edca4c99f2e5954b237bc431de0fd9b16e35f9ce34e6e92033fe39d0c87d",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "8d3c5e92-13bb-4e08-a3a5-6d47cd0095ae",
+      "name": "Newtoki · New-toki-326",
+      "updated_at": "2026-11-15T19:36:02Z",
+      "dimensions": [
+        719,
+        216
+      ],
+      "watermark_sha256": "83b723930ed778130aa826bc1508eac388bbdf16966e2517e6f8044823e96cf8",
+      "asset_sha256": "79292dbbd301f1924a7d58c4d99d3a04caeaa2c05501df2d01250394af7000aa",
+      "profile_sha256": "1dc7a47e6dea77e01de5c08aaf3056dbdd7c2c98dfa7526b6f820e0066faedf8",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "7d6a0fba-3672-4864-8c79-75e23fea0a14",
+      "name": "Newtoki · newtoki (made in abyss, lighter)",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        190,
+        202
+      ],
+      "watermark_sha256": "fbe2b927245a9f75f9fb9c9675fd87797021bd000ac437ffe2d1db150442e66b",
+      "asset_sha256": "583cde95eaf9e4b0d4e1d847172f086beebdda8684d0a596f19abe7f3aa65154",
+      "profile_sha256": "c73ff89d03879722d28ca49ee8ac7a66d3f9af1bc5c36f690166bebf6be21176",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "71767b74-3ed9-4beb-a1d7-a948e60aad1e",
+      "name": "Newtoki · newtoki (made in abyss, more opaque)",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        180,
+        190
+      ],
+      "watermark_sha256": "98e8a7972c687606b6e0b523815e3625ea3970dc13e752308c3cd61e303864e1",
+      "asset_sha256": "dd9dcaf15373bc50491985c3ed8415a267c8c2bc9945bb5d784dc9382b04843f",
+      "profile_sha256": "c367a62bccf668095a2ebf973e002c6006c78f9b6051843e5f75a18b6cd15299",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "d4494f90-ab0e-43ae-a8f3-408fddb2bb9a",
+      "name": "Newtoki · newtoki 2023",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        205,
+        214
+      ],
+      "watermark_sha256": "a061fb353a43c7ae3ea32e22795db906c3782959402653b6b5e21242fc4d334a",
+      "asset_sha256": "17b6da23a5d5da7c835366fe15e97a37c1381b2add7f64780d6e7c94b79ac5ad",
+      "profile_sha256": "badbb9e8af8889c57aad87fefaa3064ed0ac50cc914d4db2f7d6cfccce1d9539",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "e1b7ffd0-96da-4689-b3fb-94e8429360dc",
+      "name": "Newtoki · newtoki 42",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        182,
+        188
+      ],
+      "watermark_sha256": "062f57d6b8151ec6e437d77c239fe972edd445fcb76a9126f15e1b9e07cd5d96",
+      "asset_sha256": "e9f787542f0e464b23a9063fa7f178509996172fae72bb9a1ce2e7415e245bd4",
+      "profile_sha256": "637edf93a0f280cae36c2e04b1989e211eb42f2e36170374a603325e3a4aedd4",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "36119208-4090-4e07-97b7-319ae9bbdb64",
+      "name": "Newtoki · newtoki ad",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        182,
+        196
+      ],
+      "watermark_sha256": "dbf3064cabd6c0fb70a3ec3ca3f1483841139044dcc4d3ec81691548dd77d546",
+      "asset_sha256": "7b9d954c30a4b1c980de86171c9db508bc74198ba68c8f6ae52b3d660cfcb3b5",
+      "profile_sha256": "a5ed2e61d42ed16245ddaef7b222d456e03f24097b5df9d25dff9e98cad31842",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "bbecb631-6d57-4ceb-a66f-dc346b2990a7",
+      "name": "Newtoki · newtoki color 2023",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        221,
+        209
+      ],
+      "watermark_sha256": "e943f54ee6adf029f188793295f878167e174356d8040683d08107146397ca93",
+      "asset_sha256": "27db5767b6461c02989cfc15d11dd0fb247654ed637975d72135931bac6c2349",
+      "profile_sha256": "dd4b3ab468bc589b88b4dbf283ef0bf2ecc1f00d73a5940aa5b6a8c3b228d9e0",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "7aad32d8-96d5-4fd6-9f1d-e45e7bf44d0c",
+      "name": "Newtoki · newtoki color small",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        138,
+        143
+      ],
+      "watermark_sha256": "f153c8f931054fcea38b24401efb20b3a15194409a8353fcc816c9b74fb39338",
+      "asset_sha256": "ae66e57e7a747dc088dd7b8e2ce6ec0cd0a3a5f5e7d57599fcec6a5004e62e4d",
+      "profile_sha256": "2f99f062536e603ef148ec0ab31796709a4a6ecb9e4e1147dcd8798ce52ec497",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "a2c10a6a-b615-4f5f-a74c-b3ff2d3ec31f",
+      "name": "Newtoki · Newtoki Coloured 3",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        203,
+        201
+      ],
+      "watermark_sha256": "6436ed619e3b60f93c55ef1a8f3d15cd247083947a112dff76c75c071b3ec6ff",
+      "asset_sha256": "e4b7766c56f1f6977744044d05170d0a04b91ad2166486dfa9e531a5ffed91b9",
+      "profile_sha256": "7005c7afbaa04fdec320c50c3cfecfefbe5b992619ee3ab81941128e03cc8401",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "bb8a04e8-28c4-4c30-88d3-0fbf835a9aab",
+      "name": "Newtoki · newtoki gray",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        197,
+        203
+      ],
+      "watermark_sha256": "18c14ba6b89b215dd084b7f1187db932ba217b79750a81f96f014b5b2017cc09",
+      "asset_sha256": "937badf82be934e28a285b5c50661a532d8522fcd45ee904c750d3831310e7d5",
+      "profile_sha256": "269d57a7005772e918060ec67dea1e64b16f366eaf7490ec2dfcf4da2bee5e81",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "0fa0b83b-abc1-4a7e-bea1-bfb531f4327c",
+      "name": "Newtoki · Newtoki Greyscale High opacity 1 2",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        198,
+        200
+      ],
+      "watermark_sha256": "0c7b81d347e2bc1d1a7f7eb15a6a77e66654f304a0bef608c17d5be1d22fc9b9",
+      "asset_sha256": "a45836cefb1a6dce67b70821c0d3745fe8f8d9eee84ea8f04605d8efc56d2cca",
+      "profile_sha256": "58cbdc9cb21e91addebffe5909af17b1758c4fd3934bd4f95fd2edfcb04d04d9",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "fbea7280-208d-4dbe-9482-b82cd9432981",
+      "name": "Newtoki · Newtoki Greyscale Low opacity 4",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        226,
+        215
+      ],
+      "watermark_sha256": "d35ef29e02be9ed5de1ee778bb3d418f27ae89dbfc4b54ce091b25036f78fa8d",
+      "asset_sha256": "52c70adc2160689251b37aaad889bdbb28807b4e36ede11307a685fed7d59bb6",
+      "profile_sha256": "a38a57f323cb5cddc13091b513f71875f176bf83b73a337560143ddb73856f8c",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "8f389d32-9fc0-4d77-8c9b-8725521d86ba",
+      "name": "Newtoki · Newtoki319",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        198,
+        197
+      ],
+      "watermark_sha256": "88049c5d0865d5f462711b93cbbd52b4c535271b2aa05b02883327b3c153645c",
+      "asset_sha256": "31469f59b580bc4e6b76c4a43e4ef8e85e0976efc648d1a57167690b9248cdf7",
+      "profile_sha256": "15410156e3b5599c87a49dd1d80e0f5e2b26f44635d06a42d8ca80d1fc053b6f",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "0508a551-d3af-438d-8669-2efb7ffcbebd",
+      "name": "Newtoki · Newtoki319 Cor",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        152,
+        191
+      ],
+      "watermark_sha256": "9f307397fe4f6c44e21e0d8624316c623eb536220bd229e9b4ac721da72f2c0f",
+      "asset_sha256": "00016255136e6ac8dd43862f61f7c3c94a93b70331cb49f54de195e881fd7fed",
+      "profile_sha256": "0323359146ef93e112578790163070b24e9278de48557078865a82b273ce1a67",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "3982714c-ffb8-4ce9-9b21-fc6d449f271a",
+      "name": "Newtoki · newtoki321",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        157,
+        183
+      ],
+      "watermark_sha256": "027b9e6ab5f8a3665f4e45a3f65d5c05a4d47369f98c78c3362710db8046e2fd",
+      "asset_sha256": "1186a72e235e89c610ceb5f11da320bfc6072ccb64bf48d9d0ca3ca7f64b6c4e",
+      "profile_sha256": "bce256122c94246678d53b57702e0aab17102ff0e1723be4d4a3117da4c397c0",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "2cf4b813-8149-4d2d-8591-d1a970499203",
+      "name": "Newtoki · Newtoki321 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        152,
+        191
+      ],
+      "watermark_sha256": "0fc6f932127d1cc4c98926c81d986a29eb588442e588ffda66383fea52cc1710",
+      "asset_sha256": "80904247f16746a348a9bc9a457f607cfef5d6a310272cc0cda3368fb72483ad",
+      "profile_sha256": "2b3f6fb0af5443b26581304b2d103a1372f3dec6e6931e262c939b479411c645",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "d33a9d3c-432c-4277-a672-4434bc2577b1",
+      "name": "Newtoki · newtoki322",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        154,
+        187
+      ],
+      "watermark_sha256": "acbdb4f675e7d14da1473ed27be9ab66f9adb5f00aad6f9efd8832c5e7c7ed0b",
+      "asset_sha256": "0da4114f8b564384812c1db5edbaf1c5ec40f3b957063da6b6ae8078735ad794",
+      "profile_sha256": "6637495154cb5b6316d1bd2a5d2a55f2e5c57665605239379b7277d3cc8aedfe",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "75804ac4-8c23-4f8b-9777-94af06b9175b",
+      "name": "Newtoki · Newtoki322 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        152,
+        191
+      ],
+      "watermark_sha256": "e7652eb2b88ef251f6728556a67b988cec98a79d03630c867fe475133e548e02",
+      "asset_sha256": "0245b396f46082899fea589170b51475dd110634753b730255aefab1a8aca3b9",
+      "profile_sha256": "7775307a371ee2deb5b437e2d24ea6ef4b9b4021562ee379af16a2333feb8e73",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "36c201c1-c6da-4cd8-82c6-d42b268b0586",
+      "name": "Newtoki · Newtoki323",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        217,
+        206
+      ],
+      "watermark_sha256": "3f9c1694daabaa94af81470d8d96126135a4738a8f269ca6065f7eccda0d4408",
+      "asset_sha256": "bf8e80ff7c5652f87ef54000b069c493d03044857d6a64beb5daccb17a2d2b08",
+      "profile_sha256": "b7d9b79c5b4b7a8a4505c4d0da8c0baf8f311dc89b2e6f6bdc0d0f5d28d0f780",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "2aa691ac-aa74-4db6-8945-0dacc7dd5c64",
+      "name": "Newtoki · Newtoki323 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        152,
+        191
+      ],
+      "watermark_sha256": "9230252705d2241f255389de7304e048de6c5f8c1f5d24f8e4931a8ae8dea320",
+      "asset_sha256": "375643a6bc56892fb4ed7f24e29397a25c1760d043aa6e0e401837046d1b7b6c",
+      "profile_sha256": "782eb1d5d8d029bd50c768e810c190bc1f218e87326b62418895f264edda9228",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "d1f04f7a-0c15-4b8d-8c8c-ac34811199b2",
+      "name": "Newtoki · newtoki324",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        213,
+        186
+      ],
+      "watermark_sha256": "9f8d67afe7039625f883f3204cf54233b0e85ac20e0cdfd0725a09a233b5841b",
+      "asset_sha256": "07376c8707256a5b89facf5fab12dbbc1d78d3d20b3e36faa6e296804bbf7fb8",
+      "profile_sha256": "12bd44c5432c9f4540e5cf30ad4989766038342f87a10f920a35eb4683d52ff7",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "437313ea-edb7-4407-92d7-b4e450216407",
+      "name": "Newtoki · Newtoki324 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        152,
+        191
+      ],
+      "watermark_sha256": "6b72ed0d766db764284080590e30f49126d6affa2dbe6c0a55c60a70501fac6c",
+      "asset_sha256": "a8d158a3ac4fceb423696d69ecb22612e4bb5fcf7500cc4642e383423af32be1",
+      "profile_sha256": "2784326a7c6195d3150ef9bb86c6bacb6711e20ec3fcef4dd47c6c6dabb34081",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "b182cf69-8fc8-47b7-b27f-8de1c34c9e65",
+      "name": "Newtoki · newtoki325",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        170,
+        180
+      ],
+      "watermark_sha256": "6b3ad84e061ec70fd71261ab73e9018b68f16bc69a799666c6a7af8dc20a3657",
+      "asset_sha256": "e63bfd7a03f2ae5ac0f7567ea6c3758c7405908ce57bcb0d2f187050bc845c3f",
+      "profile_sha256": "0da591dde6b76a758a4c7ae9e9153bc91ddd97301eb48f4a59ef7ff211711a54",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "73e4c1ac-0613-4b28-b335-36df4d9010ee",
+      "name": "Newtoki · Newtoki325 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        152,
+        191
+      ],
+      "watermark_sha256": "c36cfb869b53a0ae9386044577382c6cc6a8f96cc416e4c19fb907b919b2b323",
+      "asset_sha256": "3a693c2921a5f30ae242056f48b42161b722a4a4e59fd5edbfe0cbc6c37c7e56",
+      "profile_sha256": "178f4b1fe8037375f5cd42d35a2f8e34f009095240dd33ab547fd855d15ea21d",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "ef40152b-cd51-4446-89ad-f50f8d2a71dd",
+      "name": "Newtoki · newtoki326",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        159,
+        181
+      ],
+      "watermark_sha256": "8db41038549cfad6a326a08f631237192fe79af5a515d351b520266ae35ba774",
+      "asset_sha256": "849a20a1771f983b51f313f04bad9dd57031f8c2037212cb166ff87c1ee89ab7",
+      "profile_sha256": "5ed7e84c6bed64214f051119ba7f9048d90064ce61043f6ecd4c1d367ad7189b",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "f4426b06-27df-41c8-b3a2-823773ea6698",
+      "name": "Newtoki · Newtoki326 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        152,
+        191
+      ],
+      "watermark_sha256": "d1a4a167aebb3df9b89072b7a7a3cdf287aed1a08ef452723da871bf59b70fb5",
+      "asset_sha256": "06b0a7e0b2dfe276ac84c5df0f03023df00ffc38850961b53cc0cd225fbe492c",
+      "profile_sha256": "31f09a34e65b4d65940ad452d863b57d6a6046d6cb37263899458253e5717822",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "23ae0b43-788e-45dc-95ac-b781d08cf4b9",
+      "name": "Newtoki · newtoki327",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        176,
+        178
+      ],
+      "watermark_sha256": "9708e91fa2f04674548cd9e611302beeb923137403d9b5edd748dd1274a4639f",
+      "asset_sha256": "20ada72ca3c44559b3b53a14861c73c1543b73b6c9a017e6d82fc3683bba99ae",
+      "profile_sha256": "90bf0509666b51ea9a53d559b5df75b55baf748860acbf7f8f3d34e65a7993ad",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "6f8b71ff-aea8-4fd8-bf38-8cadde1a487a",
+      "name": "Newtoki · Newtoki327 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        152,
+        191
+      ],
+      "watermark_sha256": "459ce7cf4ea97f7f5ee2ae58c22c3d00a90365c71bb1dbc1549ba153f167cd82",
+      "asset_sha256": "be588163457929e05a92503cba5a6b852656735795e67e94a49147677604b16d",
+      "profile_sha256": "b611db61a723c0dd6d1571d38c529a34b927f10abf34a9a4d0cdc43640eb8fa9",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "d8ae6e20-4cd9-4e85-b2fb-3b276fa32afb",
+      "name": "Newtoki · newtoki328",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        185,
+        202
+      ],
+      "watermark_sha256": "59c913d60c2844ffe53da1417a3676d5ab2b6763a66fcd8d57fd5a4cc9192df3",
+      "asset_sha256": "6067ee18f7e7412dbaba119937aec24e08094ee89cc1dc3edea4d0bae8e33e35",
+      "profile_sha256": "38ec66fc0a0f88bd062398f840a57e30a7a34f662772c1862f94552f6bd28cfc",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "84b8fa34-f56e-4f7e-969b-8460039eea86",
+      "name": "Newtoki · Newtoki328 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        152,
+        191
+      ],
+      "watermark_sha256": "a81528d37e93f5d617fa845ec7d42548dbffb558061ece99b8fd597a4552e8b6",
+      "asset_sha256": "a66b31406e2d772bd620e353c04e89d29251e5d989706da1f9b210b862460078",
+      "profile_sha256": "960f94746bd3af16ea8d071b5c7771ee402e6032f11bfd02e6bbea616d2340a3",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "97710855-5208-45d7-bfd2-223e86ea24ae",
+      "name": "Newtoki · newtoki329",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        176,
+        177
+      ],
+      "watermark_sha256": "23baaa7e2c583c125d66a49a450865a6c950e2827937df09687a8fa12608a97b",
+      "asset_sha256": "a877fa5ed1643f091a69f16966c192547dc8dfd1dbbe9c8dec48d0ceb87b687d",
+      "profile_sha256": "c8118b1db43e13db8737b3f5d9dadc39e604ce43185b9f328c3429a8387044e0",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "d91b9264-e1f3-4eea-821f-a95ace43cbc8",
+      "name": "Newtoki · Newtoki329 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        152,
+        191
+      ],
+      "watermark_sha256": "2d3cfe3e27f5f442a006432a0dc76ab99c8d5b6633c6be5eded43825e6162997",
+      "asset_sha256": "6029d9f89e2974cf20bbdab2736559ecb0ec8a23cd37527e4a6234933dd2a416",
+      "profile_sha256": "229ec64cfbf5fc7dc271225abb7435654c5490e1a32905582dc6ff1fecece60c",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "c8c562d2-7e05-403b-9aff-eeb4dfbc3466",
+      "name": "Newtoki · newtoki331",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        162,
+        178
+      ],
+      "watermark_sha256": "b1df84eb67212115faaa3611e1b18475205ea25760f0411165f4e4acc247bd89",
+      "asset_sha256": "df5ae5ea75cb58a406bce0327cfdf30443df90186a23b199f00b9355986bd533",
+      "profile_sha256": "240508a096c4ef97812b77fb989365cac954d622eff515557748c2a229e34cab",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "06ffe93c-2cbf-4ea7-8a80-343797342824",
+      "name": "Newtoki · Newtoki331 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        152,
+        191
+      ],
+      "watermark_sha256": "cd013148e6bec388e91f91be10d30ef0e85a227858c99a2ecae0e312e982cd4b",
+      "asset_sha256": "4b9cadd01ec78069ead45a15b24573143028883d80fbd4671967a89af51bd78d",
+      "profile_sha256": "8c9fc82bb68dea6a7659e7060b6b033a3c9a3ef08275d154a0b2b33dba603d23",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "4a2f747f-ed39-4ac8-972b-af114a8a6e02",
+      "name": "Newtoki · newtoki332",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        154,
+        173
+      ],
+      "watermark_sha256": "291404f8c202b08b4db72d8d7c3a24da5c115084e724e125dedc61bd7f423db4",
+      "asset_sha256": "f50e3ec78a7e1ec8546c05fdfd8250245162edd144f2a84041920bb963934603",
+      "profile_sha256": "4dd0e0b14c2557ae29e299bc60090a0a13c7b4558a1b6f25bb36bcd883a45446",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "60a9efc9-cf8d-443f-8a4f-42fda7de0dd4",
+      "name": "Newtoki · Newtoki332 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        152,
+        191
+      ],
+      "watermark_sha256": "764e4eaf0b59a7461762508108fd0e1314779bdb3b6ec9be010e7d3c5f567a26",
+      "asset_sha256": "ad7bc8b28c46f03f7218ec3cd80b12e27963b6945b8c0722349d69fb43c6709d",
+      "profile_sha256": "77797201158bf6721c04c3a0897a0203057d0bce2238ad64433994da02cf527f",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "18d669ae-68e1-4dae-bb34-6194e5139439",
+      "name": "Newtoki · newtoki333",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        158,
+        182
+      ],
+      "watermark_sha256": "d8cfb95bb1b2224510efbf1d9213d27bd52071b767c9eadca9707192f2adc2c5",
+      "asset_sha256": "bd88e305d4655977bc950827e64bb390db0eae97af6287e6ba304c4fa6fe1cd5",
+      "profile_sha256": "9b0a40e967b5e7c825b738f8f9a41ec7d31af2ad0c4c9a67b4849ea476c20db9",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "f1225b9f-ec52-4b26-b127-f0acbf3827fe",
+      "name": "Newtoki · Newtoki333 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        152,
+        191
+      ],
+      "watermark_sha256": "c4916726da86dfe4d561bcdcf3bf777ce991a56893b6dfe06011f388fde4ac01",
+      "asset_sha256": "39ffc861735eed967210ffca512cdbf651e1f704a306f8a9ca9481e220bdbae1",
+      "profile_sha256": "f67317c9b892e6316be5696524e8b1d7f5c1a1081eb9e0ff8ea9827a613686c3",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "bdd9d6f9-8bcd-437b-a5f3-a1a76312f0ad",
+      "name": "Newtoki · newtoki334",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        163,
+        179
+      ],
+      "watermark_sha256": "0b275fd19f1ba664bd940304703fb85c88d3af4fda94b903b49c81e81d569aa2",
+      "asset_sha256": "6abf5fafae7b24cea76c24834b7dbf6ca5955322aeaf15d0bb67e5cdf0853661",
+      "profile_sha256": "05ffc520199d042b73ae896db3e6d42a9312a076a99cb0c801f34c7fe90eccfb",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "ff0fa0a7-337d-4d9e-8aa0-170ca394e683",
+      "name": "Newtoki · Newtoki334 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        152,
+        191
+      ],
+      "watermark_sha256": "ddfe8cb97b9a7c9914143962737c87b09a06869056e14d4490fbdc1934efca7e",
+      "asset_sha256": "756fa3ef39d3b915fd8689be72efda2e2bec78256e47e54796ca3487632c848d",
+      "profile_sha256": "4c60d4256b56fbdc659ed7f1ddc3db7b31a1263ffafef1f78c47168ffeec332b",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "a7232e73-8038-45a1-af1a-f7a6dc76a611",
+      "name": "Newtoki · newtoki335",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        162,
+        185
+      ],
+      "watermark_sha256": "0ca8e69eca1506bb4be1bc485f75fdb6fa00b2f1258df8176132c20ea2c809f3",
+      "asset_sha256": "65442d9d8ff22552a9c530e6aa02693f6b30b72e5d8b76a6b6577439c08d150f",
+      "profile_sha256": "208c89f8c45ab427a28c5af18d4998951f708bfe158d4208bb2ddf54b8d9507f",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "bd60e44d-366e-4788-9612-e4c4b9927d8e",
+      "name": "Newtoki · Newtoki335 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        152,
+        191
+      ],
+      "watermark_sha256": "8d6a2156c85d46a617b5085085c90080e544fe643e280c1389345874130de996",
+      "asset_sha256": "02da5fdee57311767e1b39f9d10e681e1d96a9a931bb6c4f2d264965290fdde0",
+      "profile_sha256": "18ea17030efa0fb8d6422d80e24a6b223104ce9e681d414ea8ed9183c30e08c6",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "62c43f05-2ed6-44c7-94a5-5f488dc9c3be",
+      "name": "Newtoki · newtoki336",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        165,
+        181
+      ],
+      "watermark_sha256": "d7f135706bffe7241261020fdec36badbf324fd52e3a7ef0a787c40fe6538c1f",
+      "asset_sha256": "2eacf66bade51a7bf3186ef476d20507df502b0ea91c1e27ed98e79c87b16742",
+      "profile_sha256": "4d0b11ac35907e288d239d7f69d956f7b7a9a9ccb9e5e1eefce22e2ab45d6939",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "65e91a92-de5a-4df8-a45a-d65b6b9871e0",
+      "name": "Newtoki · Newtoki336 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        152,
+        191
+      ],
+      "watermark_sha256": "f9c63055a82bb46e79b86c962d44824a6498ce7aabcfbe54457f1d288071e60a",
+      "asset_sha256": "9006e73c23fbad3ca4c6e300490d817f744af83dec1e38927903b2270cfd44b5",
+      "profile_sha256": "0fa04165d2ca8f8610cd01e1a6d539568a614f5ca4692dade13dda740f6a7aa3",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "7a033db7-ed2b-47f8-a6dd-0412329f3cb5",
+      "name": "Newtoki · newtoki337",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        171,
+        185
+      ],
+      "watermark_sha256": "0928c85926b68ceb5e6959534c24ca7ea43f533b6e1679ddca4ac3f193b911da",
+      "asset_sha256": "ff80f3dde4e5cc74a8828b6b9a65ff5d769df1c65fc1e68469f7bccb7ec28e2b",
+      "profile_sha256": "625e36cc8ea25853de261578bff1088afff749f0fe347d709d0670e354b0215c",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "d95587f7-f0fd-46b2-87e6-edf3bbe74fde",
+      "name": "Newtoki · Newtoki337 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        152,
+        191
+      ],
+      "watermark_sha256": "9649dc47e7365cad81a01956cf417dbad09b123ea0bf000fdfa51a427d511c3b",
+      "asset_sha256": "fe7472c8b40cd1e17597671dcb6b00fff8ab66bceb8ef7a55051f019d22a1290",
+      "profile_sha256": "fd7073e152304dc1d922c9a12e798fb923fd105f59a6b3dea7eae1809e1e9adc",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "23833905-f3a8-4691-99c0-d73df4bc3c15",
+      "name": "Newtoki · newtoki339",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        170,
+        184
+      ],
+      "watermark_sha256": "9c76240e40f31f2f1824a2c5a7a33eb108f224c7c2216384664a02f1cdde0935",
+      "asset_sha256": "0ecdb6dd41cbef52ccad63e6d256dfbd54714f6afe8c15cfc6ee5e8ea93b8d47",
+      "profile_sha256": "dc04c9f7289196f38c0df88560295527bff3bb88a50d652b8b85749ee6b01a33",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "294cdbb2-1a34-44f7-ae2d-fea73b8572a6",
+      "name": "Newtoki · Newtoki339 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        150,
+        187
+      ],
+      "watermark_sha256": "1ab5b64d9ab8c25e2abbd970c637080d3fe0d64683db2f0087571f917efc39ab",
+      "asset_sha256": "8fbc6087e79f7acb165e3a07509d2404e26d81d74020fa04d665476a4be020ce",
+      "profile_sha256": "e206356c242b4372bcc566a286c660e82ca263160ce5d9fc1a5df2675b77522d",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "4f05947e-a0ec-466c-a687-5e2a0b1492ef",
+      "name": "Newtoki · newtoki340",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        163,
+        179
+      ],
+      "watermark_sha256": "66cd42cce0bc7d6eeeb3b196fc01ff566691aeda7371bfbd03f7d285bf6141ca",
+      "asset_sha256": "ffce5968e9b5fd10ded807c302569afdcf61354042526d076164781b68170c58",
+      "profile_sha256": "ced01823d7a1de3fc4de82f6ccfc9f3256efdaf4880692a850d368b3d163e7f1",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "32be5d06-3775-4316-ba3a-262fc66c8096",
+      "name": "Newtoki · Newtoki340 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        154,
+        186
+      ],
+      "watermark_sha256": "2145acb894cd986ab531fc40f81fc66a7892dca247341e6a152c9caad527bdf5",
+      "asset_sha256": "3a5ac047f03583d607a55d4c431c1f99ea6b02a2c5e5a9e00cfbddafa957bc55",
+      "profile_sha256": "98ab01092c161f89a2fad7607b397f575711a45c2786aadd1eff783328233b80",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "45f02435-3179-4ede-9e24-c13d80c83e78",
+      "name": "Newtoki · newtoki341",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        163,
+        181
+      ],
+      "watermark_sha256": "39a3c3158f69e281f9a526035306f61ad74f5b9fc815427e0bb6290c19a07572",
+      "asset_sha256": "08639a15f2d0e2039296994c9be0a060b83146545c7b4fd19bffadc779454f80",
+      "profile_sha256": "de3cd2046e78a98dc96f2f7395883bbc92f45746e520aaf3a5a3e2f42906d9fb",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "8a6ffb94-6225-44a9-adb3-89679d240cf6",
+      "name": "Newtoki · Newtoki341 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        152,
+        186
+      ],
+      "watermark_sha256": "13c8d500a0bd22d03f155fdbc5c8188104788a00658dab234145deb9ac70250f",
+      "asset_sha256": "72a724910dbea3c24a57fa4411a26638ffe25019ee1f59cce1a3f693baa9bb79",
+      "profile_sha256": "16fd95f531a15d84bf803d53c1e7d53130c70ee0a6e862bc6c25678476375898",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "7b19968a-7c86-4277-8280-116c166bf105",
+      "name": "Newtoki · newtoki342",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        159,
+        185
+      ],
+      "watermark_sha256": "30aabaa149d443b2f0c27fc19bdeaa5efa752b527a63a7b9dea4b42c36cbcb49",
+      "asset_sha256": "5ee17e3971c8c8dbfa1acf97cd195377f591d41cf0883caa6d4af9de262fd5e5",
+      "profile_sha256": "a211d57fc7395009602eca7e6cb73d97c25155922b5f0dd68a253cca4ee239bc",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "7bca507e-b36e-43c1-b7c6-59e54c17934c",
+      "name": "Newtoki · Newtoki342 cor",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        178,
+        205
+      ],
+      "watermark_sha256": "57a400bb0beb2354f7b08e6cf48b881129f47da2e2c5c6b75bc58548ea37b188",
+      "asset_sha256": "9b8ac1e46ca98c81e555fa2beac61e4e049eb8e459a4ef35b4cdcda7bc117be4",
+      "profile_sha256": "6a026d443a1d4a96e700e31cd892ea31dd49aaf31ccb1e33e389ca97d2ae893e",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "76eef1e0-c1e0-4911-b31f-65266fd8f4fe",
+      "name": "Newtoki · newtoki347",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        158,
+        187
+      ],
+      "watermark_sha256": "9ebd28a7d7f631254a781e88e85663282d5a62d7d8a87dccf7634a888e2f1b3c",
+      "asset_sha256": "624981bb5df4d70a3f86730efe041e04126921cfd14fc1f26a1cec758c084b32",
+      "profile_sha256": "5c5934f0322414a3ef4b576373f1faf0b7aa969f6823391ade2e95e545dadf59",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "1dc39c92-f27e-4aa5-abd7-0abad56c7bde",
+      "name": "Newtoki · Newtoki347 Cor",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        151,
+        189
+      ],
+      "watermark_sha256": "8c56e17b15f8c323ac48610afc7b3e3f3fc4083b5334e9ac5bf7ce8324579b45",
+      "asset_sha256": "261cae25e6ac0a5a96f3570ccb7e1c0d48b4d9c27e7b619dc6cdad2c526a0a50",
+      "profile_sha256": "9d7763c82576895b2cf2fdbcce6750613f55627ef19f1eac9349fe44cd35817e",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "b95c4622-57ae-4c57-9c38-d2a68707668a",
+      "name": "Newtoki · newtoki348",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        156,
+        184
+      ],
+      "watermark_sha256": "d8730bef06a3c933396a290c2b35a6dac5e65df0ecd3ad8f7cf34fcf90428d48",
+      "asset_sha256": "9d709705a610f6973d18660c1b62933e8ba8fb6f30f8aa55eb75121f76470d25",
+      "profile_sha256": "ab88c4ee49c81f904164d6dca480caa1ac29bbcd03102c1509ccda8159440e08",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "e11e101b-3e20-4a6a-a18e-954f81f60a7e",
+      "name": "Newtoki · Newtoki348 Cor",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        156,
+        184
+      ],
+      "watermark_sha256": "5fef80649e6cd113a13d23aa6babbee0d06019d3e7a83d1de7125fbd1f16ab13",
+      "asset_sha256": "a368830e510d3a1f3cecea0796b46a0f5dadf02512f1ace1cba4de98cd5d372b",
+      "profile_sha256": "954fe490270523dde1f458798b124c19f1782e2823a88efaf36945f4b6258fad",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "7274751b-fc61-4fd6-82cc-86ee568c8587",
+      "name": "Newtoki · newtoki349",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        167,
+        194
+      ],
+      "watermark_sha256": "acdbc7713ad50af37763cdfd26054ca5f7bdbb47dd7f426efbb225024f18221c",
+      "asset_sha256": "b08d7d4449e94d27dbbac3547dd90f317e2b3effaf3c2b07c6a644becd48e37c",
+      "profile_sha256": "c5667c1d23029f803d15497d66f030bdad7f5710c06d9e5739d1dee7427dcece",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "94b27c8f-40b2-41e6-99ad-9d3bf911a78c",
+      "name": "Newtoki · Newtoki349 Cor",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        163,
+        191
+      ],
+      "watermark_sha256": "619c778efcd399a966eb315d0c51f52cedac0b417f08992c6486eb2b221fb9f6",
+      "asset_sha256": "13eb319f722ad0eb314e2f700f2fe9752216ac3593433765b278521df345a268",
+      "profile_sha256": "7dd091110f3fe4968a124081f548bc8b01e12b2a22dc896a924623a72689dbcd",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "829c135f-39df-4cb6-9f30-224d654a1017",
+      "name": "Newtoki · newtoki350",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        196,
+        204
+      ],
+      "watermark_sha256": "9875d87318cade499c0860436024281020bc36da254ada8854a5db552aaaf6ed",
+      "asset_sha256": "5c5ccddd44588a1d049e8a0947f21f3e57dedb36c821315da946deaf45f52fd2",
+      "profile_sha256": "31a6edf21e40abfe8cf8b68cf8ce4ed8cfa33d09f0bdf0f055c3d3b0ab0a10a1",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "0551feef-2871-48ce-b72f-e5ca94648795",
+      "name": "Newtoki · Newtoki350 Cor",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        183,
+        200
+      ],
+      "watermark_sha256": "8549f5fb32f8b1c1d95d802be047b3c33107e783293b182bb2584b2abac78f17",
+      "asset_sha256": "29ef523eec4fb7178c98b7ea6649d9a9d7602114bec30b873ac12743bb6cdf03",
+      "profile_sha256": "88ed5262f6a3a7f373227f8cf7232d164307f00f2c8cdafd4564857fdba58da6",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "3ab6863c-452d-498b-9b8b-48caea2c04cc",
+      "name": "Newtoki · newtoki351",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        166,
+        197
+      ],
+      "watermark_sha256": "af61bd661f9b7ab08f5bc70bf079d28c60578e2ec076634914ed935a0f47dcdd",
+      "asset_sha256": "b99d4f1a8edefb43cfe57fd39139f237f8c38b81e43d1cbb49dc2a37c5d6895b",
+      "profile_sha256": "210260b6af8c7b5db2b7a140701faf1dd34862b61742fb8787f2a79e9579fab9",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "a27ef9d1-cfb4-4c01-b98b-510a4d1ae894",
+      "name": "Newtoki · Newtoki351 Cor",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        158,
+        190
+      ],
+      "watermark_sha256": "69c964a089fb47e9fa933108a2bf6e0e2249fa7ab8c0785d1126c5ee6d114b72",
+      "asset_sha256": "ef9a3078a0221dacb71122919a39921856f46843ba38776f16095484acd91ec5",
+      "profile_sha256": "6c3a493e424272144e645fd804edeac0eea70d0bd37522c9dd08b66e3c798d63",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "439e80c5-5b1d-4dbf-a2ea-eceff558a87f",
+      "name": "Newtoki · newtoki460",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        202,
+        205
+      ],
+      "watermark_sha256": "77eb59595c60b4627e00215dfb2fdbb6e9d97f6df684ce547850b02d22deb326",
+      "asset_sha256": "251e5f53bdbf2c53961786518b81761a67a59e2976a0ec72ef1e90efdcfec311",
+      "profile_sha256": "32e9a11430a57de4fc33dbab4ca001b35af95abbdc8d2f146a0e057a24cd34cc",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "91e9bf60-6f1d-4434-b10c-1674c1f484eb",
+      "name": "Newtoki · Newtoki460 Cor",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        182,
+        192
+      ],
+      "watermark_sha256": "7d88b06d5770d739b7ac915c393a09479e7e2750a58e0ed98f6fd15e827fff8a",
+      "asset_sha256": "d63b295ac937c2a8fe9a3edeb3c06312f12f7c3073f4f1eb07670e2192017784",
+      "profile_sha256": "112e09c41d56bf3d2b0b1d1493058e501bb7fa9eeec0b9e0ec4d42abdd3b39e2",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "8b2c554f-7c1b-4acb-8f3c-49d66364480f",
+      "name": "Newtoki · Newtoki468 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        215,
+        217
+      ],
+      "watermark_sha256": "fdadca9b0256079f31b0d6f9c6c1d8436d949dbbe24a4c154949a784dc946d07",
+      "asset_sha256": "f5ed96fe0efda228d9f3679560546621ac21551b56bc3c9da9ac2d62f559b665",
+      "profile_sha256": "f32ec9983c3a952f3830f483e5996205c09893592a0ca773c754f7f4f2366426",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "35772ac9-403b-41b9-baa5-e4de25a540ef",
+      "name": "Newtoki · Newtoki469",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        195,
+        192
+      ],
+      "watermark_sha256": "0fd682e1e43b9ab7e89ed57a561b8ee87959142c070ac58b3a8ef94b4bd9c8b0",
+      "asset_sha256": "ffd77c93291ab34bcd5333da3ccdcca5912b430ca49dce353a452587abf463fd",
+      "profile_sha256": "c0a15ef38c0adb490fd6f53104bb5c8364fb3fe37d28c22518bf436c00715d3a",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "23dfdbf2-483a-4124-a9c0-9221df626fb9",
+      "name": "Newtoki · Newtoki469 Cor",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        179,
+        204
+      ],
+      "watermark_sha256": "ad512fbbc6e9e9b8a27a5a070e61335ba1c38d7a3c698c1cf69f09a54fabc37c",
+      "asset_sha256": "ec0a7f18fb83d47f390a13b3dbd4d84345cd269273bb4894f06ab2910fd6acbe",
+      "profile_sha256": "b890312accb3768db0f8f98cc89952f1dd6572de1767deb1f74b1012da2eb667",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "f51838ba-aeb1-4a95-91e6-3f05f945b033",
+      "name": "Newtoki · Newtoki469 strongGray",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        166,
+        195
+      ],
+      "watermark_sha256": "4fa0e061f7975ca4a3ed969e7dfcbfa4bbcc7a66299775c26a115ad4ff5449ce",
+      "asset_sha256": "aee245c583c1e9116465bd6bde75e7efa42af1c061835b8377f226ef38b1b03e",
+      "profile_sha256": "c0544c9da5dca0f03a3f05db4e22451b65586b46793357121523ad318a0b9ccd",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "09e7fc0e-faf6-4af5-927e-5238f580b443",
+      "name": "Newtoki · NewtokiWM2",
+      "updated_at": "2026-11-15T19:36:04Z",
+      "dimensions": [
+        721,
+        261
+      ],
+      "watermark_sha256": "1be9cd7f0c7f8621463155758817e781fd636c67140913a631949588cecabbef",
+      "asset_sha256": "26cb602cf375f5a40f22b5cfa9989067bfbaf8b2439931217925f6cd0a120695",
+      "profile_sha256": "941485148d4d7575a518d0a706eb9daab91471815ed5cd7b140da59e36a34052",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "61099ff7-8716-4be2-a944-ab5af5eeb0e9",
+      "name": "Newtoki · Normal",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        719,
+        226
+      ],
+      "watermark_sha256": "455d2be6c0faf1c2ee66d3207535a4753debbb9e7482738e9e4c69498ec0aca5",
+      "asset_sha256": "3ed754e96e21fd90401a69ac3094fd7556c9c128068398d5df212e5fb56581d7",
+      "profile_sha256": "fa4408bbfaa0da567c90f2849b6d9fa1d1665a187e3d03a813b9a9fbf32a142b",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "cb368d76-2694-48b8-9257-b73f6919acfb",
+      "name": "Newtoki · normal",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        714,
+        218
+      ],
+      "watermark_sha256": "173725c2332a30cf67eda9a86846eb529f3d5fad8b74725113054d71e61bc506",
+      "asset_sha256": "10865e22fab388f573e5aa3e70949988a11b7795baf8f80e339cfe6ee3625a20",
+      "profile_sha256": "3c5049696fdfc6ecbb7b5844557b2ce2b2b032ef9c547abc94f118dac1ff2a90",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "70181fd8-60ef-44b8-9dec-fee0af86a1ea",
+      "name": "Newtoki · Normal (2)",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        716,
+        323
+      ],
+      "watermark_sha256": "5efc82dd8e5e002d2f14afedc363e8c6457957f25b9ca18b24343a60b2a4dbdd",
+      "asset_sha256": "020d35cc5299b45fc8773a05392db3f0be0923078b1e82db3ecd255bd3f2eac6",
+      "profile_sha256": "193fa40ef8b4a49add7aa0a56029eaac61ff5790530c0f89f17c426f109296cf",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "a6fcafce-d48a-4a27-b244-f0ede96b2860",
+      "name": "Newtoki · Normal (3)",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        714,
+        264
+      ],
+      "watermark_sha256": "b325a6eecd6bac4c81e66b8335e38952015b59091a2ca6749f575ea4256b5e5e",
+      "asset_sha256": "f78bfc043b213a53c37f2eb9b6f5363908116f6881fb6264ae5d5392d976e535",
+      "profile_sha256": "95a412e246098367a997304534518ed487d1fd9b03cff90fa530c3289a562875",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "4f39ee72-aa6e-41ac-b0f1-0274f2ada496",
+      "name": "Newtoki · Normal (4)",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        167,
+        187
+      ],
+      "watermark_sha256": "3d5be7f33d1bd117fd70bf2465919f8c8c97265d9d452de2fb6233cb799fa78e",
+      "asset_sha256": "97f16ce0101514f7fb8e23017d29862255a768ecc089e2c74b6613c551f32d56",
+      "profile_sha256": "2660506b7782bbd2e0fe8b408ea13df703e928dcd39163e22f80fe5e5ba433bc",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "c6b0499b-1628-4a96-ad30-ba08367f8f7a",
+      "name": "Newtoki · Normal-340",
+      "updated_at": "2026-11-15T19:36:03Z",
+      "dimensions": [
+        719,
+        217
+      ],
+      "watermark_sha256": "64619974ecb94b4209d376bf2c233e8a49cccba9f954a3ed3043b0b7bd0cdbc9",
+      "asset_sha256": "651a06d5acda59968b67ea28d2392b4200c1b9c8b0d019c1917059bbd6a98f7b",
+      "profile_sha256": "221d3a0f290c564f71c71c53be58fccc0f44974de5424516ba39c8607ed193f3",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "3182983c-0f59-464a-9320-224e1da9bc47",
+      "name": "Novelagit · novelagit 1080 A",
+      "updated_at": "2026-11-15T19:36:12Z",
+      "dimensions": [
+        346,
+        201
+      ],
+      "watermark_sha256": "45e47170d8910f2c1f7e3689d1434048cd1b143be02d3d0e6b204971dc64fdd7",
+      "asset_sha256": "a286a53b99d99dfa9ea7cea71e5f7453a343b6ea019cd001ddeabeb43111cf99",
+      "profile_sha256": "c0c6583dec6e72bbfe03da7a07837e9b53e16d8d32eb1526ec84a533e46bc077",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "ac0f5c00-b6db-464c-aebb-138b80582d8f",
+      "name": "Novelagit · novelagit 1080 B",
+      "updated_at": "2026-11-15T19:36:12Z",
+      "dimensions": [
+        351,
+        195
+      ],
+      "watermark_sha256": "293afbb16e85f61639dbd1461bbd18176e705a0aedd26c59553b6d49ff7483f0",
+      "asset_sha256": "4e6f33d928bd6935426d3e555a54241847d61df814d246e6e1a0d04ebe094ef4",
+      "profile_sha256": "337e211bbd1b56d44e654297bab1ff7442e95d3a7d269b820dba5a30111e385f",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "29b973f5-5478-4c4c-982e-839d6dbb32c2",
+      "name": "Novelagit · novelagit 598 A",
+      "updated_at": "2026-11-15T19:36:12Z",
+      "dimensions": [
+        170,
+        96
+      ],
+      "watermark_sha256": "de39d9d39df4ed296c44a3daae80b7ccc9c0e7330568e12677698264d0f78b60",
+      "asset_sha256": "948e8b140a00e6addf401f54a794fbe43ad487e917d4a495de540603eb510d96",
+      "profile_sha256": "56843ba1f1ac8e57f7d498e0bf5b458868bd57976a05aa2d5161d6fb1b436a67",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "2b30df7d-ec1b-4db8-ba48-a6003616f94c",
+      "name": "Novelagit · novelagit 598 A-b",
+      "updated_at": "2026-11-15T19:36:12Z",
+      "dimensions": [
+        186,
+        99
+      ],
+      "watermark_sha256": "16c3b9716913cbbcdfd971fbe60577bbc305b88822a9f060f063247de31d950e",
+      "asset_sha256": "086e0404088d117632e3d02edc10979c2cdf5e9970f6c9c96d0d4580f071c1e7",
+      "profile_sha256": "b0da0fd45616e501e85de61f89e837c26cf4cbf548f791aecd376bfa134edaf3",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "0bb33d2e-5dc4-477a-b640-6307027337d0",
+      "name": "Novelagit · novelagit 598 B",
+      "updated_at": "2026-11-15T19:36:12Z",
+      "dimensions": [
+        210,
+        118
+      ],
+      "watermark_sha256": "991f3595ffe8abf45167c1e2934979a4d0b660736498881a564fa43743bd406e",
+      "asset_sha256": "8393498f1dbf81822046b2c9e5fa7316d31b4e14e5aa44ea2cb96dbcab2c879b",
+      "profile_sha256": "10f55cd9284e56cd19111299e7696aa47aee9f9a1dbc23d081d623624d3e1427",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "55a3e311-727a-4dcd-9c9c-29e4e25244a6",
+      "name": "Novelagit · novelagit 646 A",
+      "updated_at": "2026-11-15T19:36:12Z",
+      "dimensions": [
+        219,
+        110
+      ],
+      "watermark_sha256": "5322f2b26c7e4178b36b5a159b7401d66428ae7d1c60b19d45e28f2410106c4c",
+      "asset_sha256": "e419a8d6da5245ecc96fe27a8f260aa4e1cc3161a0fd56aad53957f37c41c193",
+      "profile_sha256": "02719d508d3fd82e066e1f3076de8c4aa2effa0746a415a15e967cb60a9eb6da",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "ccac0ea9-69fc-42b8-8b31-199bfc3554ba",
+      "name": "Novelagit · novelagit 646 B",
+      "updated_at": "2026-11-15T19:36:12Z",
+      "dimensions": [
+        216,
+        110
+      ],
+      "watermark_sha256": "a2765e25cd374ac3307351f0d3cbd1e6a4889337509eac907d3dec1b80110729",
+      "asset_sha256": "a0a824f13688c761631bf45c171d36b9792398db32e75bdcab48b38ecac5fd8e",
+      "profile_sha256": "78933ed0b06aa5622604ad9979bcc150202ef127536b0bf30f0e606c316615ea",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "e74c0f7c-790b-4ed5-ae7b-81a3e2fd0372",
+      "name": "Novelagit · novelagit 690 A",
+      "updated_at": "2026-11-15T19:36:12Z",
+      "dimensions": [
+        233,
+        110
+      ],
+      "watermark_sha256": "4367c53a08d227bf6573ef05513a947d2deeec794968bbd4c930f186f424a79e",
+      "asset_sha256": "ef9d76ca979aa5461d0d78cf722756e2c1c1e07feffac32c150f02cd46b73774",
+      "profile_sha256": "1e36a70df3e488e0483cf2520d66b3953bd06701353b5b5481a6e4becfaf9124",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "1d5b9c53-1f95-45cd-8a09-ce57873fa98c",
+      "name": "Novelagit · novelagit 690 B",
+      "updated_at": "2026-11-15T19:36:12Z",
+      "dimensions": [
+        227,
+        110
+      ],
+      "watermark_sha256": "dd08e41f544d64e343be30566ff738f21b7d2da51207debd4f3df7f999a112f4",
+      "asset_sha256": "a888f34668d3748fd8cbc8ca0b509a8a66b677da9add766cbe99584e0eadbe28",
+      "profile_sha256": "4e099a32096b6898ec760877338497d89717832056f19e07e9bfb790406a1c65",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "4da6fcc3-0650-49be-8632-98c41f4204e9",
+      "name": "Novelagit · novelagit 720 A",
+      "updated_at": "2026-11-15T19:36:12Z",
+      "dimensions": [
+        249,
+        149
+      ],
+      "watermark_sha256": "765f75a39a35826cd005203d64e77b06434d597034298a2d1ab2c2c156d8ebfa",
+      "asset_sha256": "09fb525c559b2b8b5563d47d23bff2f3542bc5a1c9a60b1b8e2dda8df503ca61",
+      "profile_sha256": "492f03ec0c51e7808954feee45d25e3a2f4a3c7c7e84e0e36a54c672e5204311",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "e0c99105-cc5d-42db-a77f-b7d3f874810c",
+      "name": "Novelagit · novelagit 720 B",
+      "updated_at": "2026-11-15T19:36:12Z",
+      "dimensions": [
+        224,
+        116
+      ],
+      "watermark_sha256": "08fa9818415360cb0c68539a355a03a7e22765d750e62e8bf05d774cda252a58",
+      "asset_sha256": "19848f26d1b22faf0e05abc602bac8b1917ce199f1836677fdebb1a25a0c9d48",
+      "profile_sha256": "6abab068883dfc26fe82c16e55c5da3e4eecd67791954e4c913fb9b1865d4894",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "e08a95d1-cf17-4ec4-bf59-a517c6f61ca3",
+      "name": "Novelagit · novelagit 760 A",
+      "updated_at": "2026-11-15T19:36:12Z",
+      "dimensions": [
+        253,
+        148
+      ],
+      "watermark_sha256": "22fe9625a90a5bed6e32be367de4cdc2c38d1ae6f601fc4f59b0987e61b25911",
+      "asset_sha256": "791a4b837eaee9c35afbfea999ad988447dbbee63132144ad3993cd16444ee94",
+      "profile_sha256": "d1ca165b7237baf571adb4d0a57fe85d16724f37320ce3e714a06062c5ea9fbd",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "27fcf062-b423-427b-9660-4c086e515abb",
+      "name": "Novelagit · novelagit 760 B",
+      "updated_at": "2026-11-15T19:36:12Z",
+      "dimensions": [
+        228,
+        121
+      ],
+      "watermark_sha256": "8f9f7b78afb7cc32585a02051e94c3325e6b63d1d11e5f875b558604d92b1030",
+      "asset_sha256": "4de7c31284dab40e0ff148db2ad179b18dc976aec720e0cf2b71b0fbff9f1ee5",
+      "profile_sha256": "9c3203b758d733653c5fc117293beb3bfa72e5b4b0066e2a9c542aaad196aca5",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "6e9bc5f3-ba41-4ee1-9a44-eea763f2b026",
+      "name": "Omegascan",
+      "updated_at": "2026-11-15T19:36:01Z",
+      "dimensions": [
+        232,
+        64
+      ],
+      "watermark_sha256": "0fb5a1d2bca3704c5c5443ca4b75aceabc7fbe549aef5c27ab0fdbb116150b5e",
+      "asset_sha256": "22fc44339111ee3ea9054bf1d95c86a2c58cebf13e1be408787c4fa739e85b39",
+      "profile_sha256": "9a8a9d851771ad1110679b174e58ef91af37d5802fd69377ef284dea4b64c30c",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "e29b1a3a-3b3c-4085-9d86-1e7a75ef5b0c",
+      "name": "Rinko Comics",
+      "updated_at": "2026-11-15T19:36:01Z",
+      "dimensions": [
+        163,
+        73
+      ],
+      "watermark_sha256": "ef0b8031c86ba56d287cae005612c14ed1ec35dfd3ef7c49bd8eb7dd6e87e5e2",
+      "asset_sha256": "5160d1aa11c4c455d3e4dd46f181400bd18b6e39b3553103b3883e31babc9924",
+      "profile_sha256": "796963c9cdbba899d653d79f91ff8f41bf6b3b0156dae76de0828e2bc8b305bf",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "1ccd644e-bb91-4a7e-a9fe-1a96cd050ec1",
+      "name": "Rinko Comics · Nova",
+      "updated_at": "2026-11-22T04:39:16Z",
+      "dimensions": [
+        229,
+        99
+      ],
+      "watermark_sha256": "001fe39d70d288c44b39a40fd2caacc3edb2173ef5a7fadfb932f13318f8b710",
+      "asset_sha256": "21d4a4aa226dd1a95040c108a36c5903037251b99cfe73ee4644222048c40de5",
+      "profile_sha256": "0e3dc4dfbadaa6075de259fdc9ffd3bd1fd1d4357fe49917ff4ff484865f8b64",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "35937fdb-ce4b-4f4b-bd02-c3602f27c5ec",
+      "name": "Rinko Comics · Nova (720px)",
+      "updated_at": "2026-12-12T18:48:47Z",
+      "dimensions": [
+        183,
+        79
+      ],
+      "watermark_sha256": "4cc051f33b40408cdb863779bf57835f39df214e2f350ae496734d7b9a287e0e",
+      "asset_sha256": "bfd523eb434085348d688c94fa8e71e13060f2cb39a705c300295a9ac681e1de",
+      "profile_sha256": "9572fcd61f24522e07f9b04481a3ebecf6f2dff16910e1c5d51e269686f42b81",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "7a45c376-235d-438f-831d-55ae7a203fda",
+      "name": "Rinko Comics · Selo Laranja (grande)",
+      "updated_at": "2026-12-12T18:48:47Z",
+      "dimensions": [
+        257,
+        81
+      ],
+      "watermark_sha256": "624550852eb903148abc1eeee38d0121c461b1dd2b756c4c0eb2394c1bbe6971",
+      "asset_sha256": "c47a0c5129c97aacb3e2873961a902a6996dd918f3899a1c17168f8b6e1241d8",
+      "profile_sha256": "c70cb4d035893dbf6b09fe06b330cdfc35cfefd7d0ba3f9ee58e730eade779da",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "981943d6-58c9-4f93-90e3-7543f4a10afb",
+      "name": "Rinko Comics · Selo Laranja (pequeno)",
+      "updated_at": "2026-12-12T18:48:47Z",
+      "dimensions": [
+        222,
+        71
+      ],
+      "watermark_sha256": "5defe74e811f9c1999e1829547efd9126f8dd68eb8b834b39f7aceff8225b267",
+      "asset_sha256": "95c7d054db5e8f30b61352fb42c0fed66877a3839711eebe2497bd979395aa96",
+      "profile_sha256": "a97d266ae87bd7a3003f07b6376e72c96c4277954c0e0001ea878f15857961d9",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "49b34707-7659-433c-b7da-6a74a85f36cc",
+      "name": "Spowiki · bluebet 720",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        720,
+        287
+      ],
+      "watermark_sha256": "5014184a72c5369bbdefb7067ca0b63a02c22ef1120c9f598225a7df5774bc5c",
+      "asset_sha256": "45708073f66986c86e93e11dc012e2a17a64c4c480a728dcb26ae77bda3ea0ad",
+      "profile_sha256": "803bafb34b5e49d0c2fbfd39560b36a921e120d6b50876457e2e0122af56da6e",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "9b61ac00-9e23-425f-bb15-307102aed772",
+      "name": "Spowiki · ExtractedSpowikiBottomWM W600H3004",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        600,
+        277
+      ],
+      "watermark_sha256": "6205be9df21ddb8c907e9b88f53dcaf725dae36e121c1d33e4fbe7ad00057bb0",
+      "asset_sha256": "1a649e2bf780baf974990e1b88f9d0138334fff357c21f03720130dde4493609",
+      "profile_sha256": "f906c3b92d679d88e8db541f41ef3ac2a4f49baf6eb1fe3b60433e8692133b83",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "f37e313c-8420-4bb7-9fc3-0e1b80f62c8c",
+      "name": "Spowiki · h2 (spowiki) 600",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        600,
+        257
+      ],
+      "watermark_sha256": "8330a0fa1ff36958c32e7dc92e7cdaa9c5470713bc9ac70a47018962b79e58b7",
+      "asset_sha256": "4fbc7eda4773d7132806a179000821a1baa03f8ae926a52b7de85e90dbfa9aa1",
+      "profile_sha256": "a80c451eaf8506c079cc23b5d75e98755734b69cff230902f080b4cf5f9cef10",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "5342a1f9-98e4-45b6-aee9-eb4e4ba48bee",
+      "name": "Spowiki · h2 (spowiki) 719",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        719,
+        305
+      ],
+      "watermark_sha256": "7f74e752a46bacd9ca50732d15245a74003353288a029a972b59c0d93dff682e",
+      "asset_sha256": "8184ff5af4e5e3de0afedad3f8ab956560a61a287ddb35a1adc936e79d50ea26",
+      "profile_sha256": "b73c9ece203a82f6366e17de1d3ae704bb6dd5181aaecac8e6ca49872a74e7d1",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "a0958f9a-fcef-4938-91bb-8009dd8ab4bf",
+      "name": "Spowiki · spowiki 600",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        600,
+        207
+      ],
+      "watermark_sha256": "a2daa15e887137bd91f6f216101a5b1f86c44c77a51cf5d498e47f15369e5f2a",
+      "asset_sha256": "e8a0a010d842d2c7ffa2a34c300a2fc3de990cd4adebccf5c0c00538b6c57e0b",
+      "profile_sha256": "11276e3bd6633dd162860299e8c8b3959f6931a5159da37ad0b3326e9df0727f",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "5f9d755f-cb8c-4418-95fe-8b4a86d0f9b9",
+      "name": "Spowiki · spowiki 719",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        719,
+        250
+      ],
+      "watermark_sha256": "d584f93b409424d322a0469c59be98c8330b11f2187fa1d63908f810721cea8e",
+      "asset_sha256": "c1562715ee62843e4e3b8f51df8b0b090ffa154be37530113a82349dd998a9b2",
+      "profile_sha256": "3c31d364800cff259eaad42adc78a18795f35d619473b2c9b495893288a930d1",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "30de3903-0bba-402e-b71e-ea1423fc50d6",
+      "name": "Spowiki · spowiki 720",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        720,
+        271
+      ],
+      "watermark_sha256": "3913bdbfee4ebd78c6b8a390e6cc6357683b1af23b9c4aed7a0326182efd1beb",
+      "asset_sha256": "f34e73f9518813811bb62ae7afcc4faadfa5b664c4694e8ef6294bbeb70371af",
+      "profile_sha256": "e5965dccea49df2e8ae1b78eabd9fa7fdbc62493fd655f9932c9058cd7dcaa5c",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "60d51eb1-03e6-421e-aae5-cc7815c01fd1",
+      "name": "Spowiki · spowiki even older",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        719,
+        196
+      ],
+      "watermark_sha256": "3d055e7ca2034ef726ac54e9ba32cf8d9993b14756e49fcabd2baa214f3a9d73",
+      "asset_sha256": "74989b215f47d163f70b7b8c90b06e4260fe68901525fe611cadc9564adf31a2",
+      "profile_sha256": "a639c80ea850d0a8b454fc430e703834a0e8de4ddd129e9940cfc7aa13b71b84",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "85ee1626-6acc-43e2-b1d7-2a093ebb7c34",
+      "name": "Spowiki · spowiki even older (with bg)",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        574,
+        161
+      ],
+      "watermark_sha256": "a33058889c0b135f193c4a647df4a78186d69e288d6dcf6990531bfb98ab4149",
+      "asset_sha256": "7c156df9f7db0f961d50e79840e4fd3ceb8d364621ddec91a75ee20789151a61",
+      "profile_sha256": "65fa68c767abd3c301665d3d4fa3941ccc09e5735e6654611ea00e866e81fd71",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "7b1c313a-1290-4f24-88a8-5731effb54fa",
+      "name": "Spowiki · spowiki even older (with stroke)",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        713,
+        160
+      ],
+      "watermark_sha256": "1361d23f77a22a6f9005fc1e976cac0b1b1ff810628ae3b940b22071ef277d4f",
+      "asset_sha256": "f46d603133b349dd25f0e9af9440b44ddb257c1b3f41e5676df5ea0c73ad918e",
+      "profile_sha256": "7bf16ac2c3a5db1424f59b693cb7d2bc66fafa3bcff63fae178815814f0dac7c",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "864d0894-7a10-49e5-9e16-b1b0a147494f",
+      "name": "Spowiki · spowiki h2 740",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        740,
+        1069
+      ],
+      "watermark_sha256": "f1620a74a68769263c25718b51dbdd4f504af603b147b94b399371f90b6fafbd",
+      "asset_sha256": "84760aa245dd580714cc095144bb5eb2a5bb61e72c4a64b4f4a17aff61723855",
+      "profile_sha256": "3b5b87ca620edf38cbf6a9cbdf8e692a08520dd7c54f3fc9eb4d4676049b3c79",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "70a72fec-1610-4d77-af08-267dba70de22",
+      "name": "Spowiki · spowiki old search bar 719x",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        683,
+        143
+      ],
+      "watermark_sha256": "307bb70a1e4cb1068e8f0e88e7a9bdd874edea35d6a30381daffad502ce8b222",
+      "asset_sha256": "6daf02ad753166c85411f2253b82ee02d5ec7522a26de34cb9a79371e673ea98",
+      "profile_sha256": "f1d9f663176f209afcbfac3092d7437173d714a17c0c5ea457a26dd7297f5bda",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "eda5c05c-5dc0-4cc8-9aef-a160a50a36d1",
+      "name": "Spowiki · Spowiki sbc-ko.com",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        697,
+        286
+      ],
+      "watermark_sha256": "de2c8961a934736c5fcbf9ea3ee6a0ae87b8852ff82b37ef6cae9d7faa6594bd",
+      "asset_sha256": "a74ad4decf541177fbff3d6508c66dd79906e31f1c00652eb925bae27555f7dd",
+      "profile_sha256": "b3f132e0f45506e40ad2b760cf18a141512e3b82cde7346e4a34d5993cf4b353",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "ec761dc5-1608-4403-96a3-50b407870558",
+      "name": "Spowiki · spowiki search bar 719x",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        719,
+        297
+      ],
+      "watermark_sha256": "4738760a881b7b3ce7f1276ad59f1732ff6170c4a7d264c9f9aec2f24dc09ecc",
+      "asset_sha256": "953e845752c65bac32561afe2f242e02222b9c5092c41f1a6743846a1dbf05ea",
+      "profile_sha256": "631791b87a40293b0aa858538a1cb00d341ad4cf9dd029268fae8a0df14a258b",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "5b7c9735-d3ac-4869-a765-b3fcfebecf79",
+      "name": "Spowiki · spowiki search bar 740x",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        740,
+        184
+      ],
+      "watermark_sha256": "d0d0108e0e7fc7165725a07bb3c4b665870a10593c69948cabb313c7c87935d3",
+      "asset_sha256": "349d52278b2c40dd519957a8ff34db945261f44c4588163c88d6a2d2b4bb03c8",
+      "profile_sha256": "1e81ad6a1a73feb2553a3131361dfd292f9d8afae75f6236a0177555a3a8956e",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "fc4a3b6d-71a5-4aa0-a9f3-766d95d4ebfd",
+      "name": "Spowiki · spowiki whitebet 737",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        737,
+        1069
+      ],
+      "watermark_sha256": "e4f992bace0de7d1e133571d5705bc86b96a2d62552ef6a3234b38fdf25bed0f",
+      "asset_sha256": "a5096d17cc4dfe4905ff911eddbafa2ec0080d737aa5e4af83c05b68258c2db2",
+      "profile_sha256": "5ad610e1418c03c88cb2c629edaf82dff01799445a6be4d9cfdeb693f98540c6",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "ea8e5454-e524-4d19-a3a1-1f510639499b",
+      "name": "Spowiki · Spowiki.netWM",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        719,
+        144
+      ],
+      "watermark_sha256": "45708834cae9faf4c2edf4845a673d2176dca66255ab1c06b7b13d9b7fac3648",
+      "asset_sha256": "22951542335d96e6d35d078221e144b7014b47da47428cc7e4db00db71243671",
+      "profile_sha256": "9a230b35e3592ac2708c23ecb153510e1ddd3fc5c8f514169875285772a0528f",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "4760f3a1-fa28-4db5-81b9-8f209222569e",
+      "name": "Spowiki · Spowiki2023 600",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        600,
+        183
+      ],
+      "watermark_sha256": "568e168b707845717a24fc2228fa20803d4373cb25adec201aae6bb280efa008",
+      "asset_sha256": "2427cc7f02085d0c21759c4d30115011ef3a1ff65b7277134c3081004ee48cb1",
+      "profile_sha256": "4e938d7732e9e5e5f68773d99c50c509347345fe7c32410ac4a01450e5293ec5",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "c1d66244-04ea-46c7-bc32-a0b3777a88fb",
+      "name": "Spowiki · Spowiki2023 719",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        719,
+        219
+      ],
+      "watermark_sha256": "7ca2a18490473b37ab7dbe2f9e97f8243087a7c69c0a8307e390be73e5699ba5",
+      "asset_sha256": "895da7ed21d399875cff834ad41289a89cad9f9bc63da95e5baa18e9080a8333",
+      "profile_sha256": "eb77388fad76c09d0b908eaef1b5f624b5d1359bb4a80363108f648ef47b2a17",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "9758910d-d74f-466b-8364-1ad8ca7e82a9",
+      "name": "Spowiki · whitebet 600",
+      "updated_at": "2026-11-15T19:36:14Z",
+      "dimensions": [
+        600,
+        250
+      ],
+      "watermark_sha256": "4f54177d2a760a98e80652cbbd3c0d29335a79d4026eb464d68a75f708789b61",
+      "asset_sha256": "8473d48023214e98ca4c8d92ef6a118a79534822c55db467a150284207fa419f",
+      "profile_sha256": "f78e4b7e2e50e81391337e169fec2c05a1390a5e5ae3b411348c0f7f8f39b15b",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "6c4aa516-f177-4d41-9da5-e0b5e85f9123",
+      "name": "Spowiki · whitebet 719",
+      "updated_at": "2026-11-15T19:36:15Z",
+      "dimensions": [
+        719,
+        302
+      ],
+      "watermark_sha256": "acfdf1b033ae2f72fb51e073afed058ad537c39531075b42f63a8efe7accd691",
+      "asset_sha256": "29ec51135b0ad2708f08e5f866c4e19d587da6cbee03d563684b76a02d496b99",
+      "profile_sha256": "ee0cbbad42890092a7dbc8b0c226bac0d6c2edc73550300574d2677455c66f39",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "fb9ea9c8-da60-4d0e-85bd-6fade4549840",
+      "name": "Toonkor · cringe pepe green",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        228,
+        110
+      ],
+      "watermark_sha256": "307d8a6766266f2b5d3049aaba0c17e65d4b3b36efe87dbf4f6ae5aa7173be84",
+      "asset_sha256": "c1bf8fc58bc00791b8a38d68539a5b77d12d4369b75493a8a364764be3848853",
+      "profile_sha256": "a80d6429ad39991e5848de36b1cc65cf53a6aee2fa11709ca9db15896c05c505",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "1581b005-65a0-4876-83da-01215d1f98af",
+      "name": "Toonkor · cringe pepe red",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        271,
+        123
+      ],
+      "watermark_sha256": "672abb0500e849f833ae328693d0dcd8fc5fe1bb7e3879b21dd7324ddf25778c",
+      "asset_sha256": "01faa8f233bb0fe58f2883362c034f1ab11e663f7f3813f09800d395784005c7",
+      "profile_sha256": "65fa0045b49fa753ef532892e2b978a80f75a272a8b85430429939813cd08c56",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "400676fc-03ce-4436-8088-b43d2e265369",
+      "name": "Toonkor · oncapan 1",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        479,
+        185
+      ],
+      "watermark_sha256": "0a9ec476617c2087d2183b23b42ebcf58099e24b4c61d6ab7b0adfb66d5b7b56",
+      "asset_sha256": "9b205a00a3786ed9b15332ad673c1e43f02253f7b648277fe60da529b25aee72",
+      "profile_sha256": "b29be7661774fe33f370cd79fc0237859e12896121b2954b867acf9945e6e1c8",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "672482df-f163-4a88-a568-7e9329408202",
+      "name": "Toonkor · oncapan liei",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        219,
+        92
+      ],
+      "watermark_sha256": "cb54d04a1780f815848d9c1aa952f1d25d6ad5f3b7bcccc0525c525045ff93d5",
+      "asset_sha256": "1391f1519fe519e7c8323674f1e4d3f7c87707d8a1c65c731123a255ad6aa2da",
+      "profile_sha256": "d9e14b0559f0d3652d9d9e1c8f06d92185f7769864e80f1fe33b0b699e5dbc8d",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "cb2e1f09-f724-42c4-8f98-3fe51e15983e",
+      "name": "Toonkor · original toonkor",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        713,
+        202
+      ],
+      "watermark_sha256": "09d115a8ecc2d6a314ed54cbaba9e10feda7e1d6d75c8639da19e9caf6d944f1",
+      "asset_sha256": "9ea4b7ff628471a4d45e38e9933db6b54c9259ad54ec541279bb64739bbe54ca",
+      "profile_sha256": "f88e590fc14c2736adf61daf4d0bd317db7bd6e8278884585ea2d719cd60aee3",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "e7333f57-2055-4943-9b5d-810db420cdf7",
+      "name": "Toonkor · tkr085",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        223,
+        99
+      ],
+      "watermark_sha256": "0c7662609d602525313e7b3214de0d9e579b70361cd268cc721fa1004eba9b48",
+      "asset_sha256": "69a45707f93223bc1d359044ed5beb5073c1a98635fc2ab83e7d6fb52e1af871",
+      "profile_sha256": "269550a58bf6112c034578327f4249c5afbc8a6786881b96814159736558c3ec",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "a540400a-cf29-4fa9-bb99-b38a5607f7d7",
+      "name": "Toonkor · tkr095",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        342,
+        143
+      ],
+      "watermark_sha256": "9de4ad6023db5fcd4dce9815b86e9bf25b74faff7ccc8fff9afd5502825b4b31",
+      "asset_sha256": "c2a24a007c4c355a9008c9a7dc87cfe6aa2af152e5e234d83220962cbefe6863",
+      "profile_sha256": "bb57c71520f2d31df5fe79f95095dc722e4d2b3ef0fe47e9ca15373ba89b8c2d",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "563d4fcf-2cca-4476-a42b-db2355ac769e",
+      "name": "Toonkor · tkr098",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        422,
+        186
+      ],
+      "watermark_sha256": "33c4e97e220ad1b02034bcf1b70c7b940852f4235b300fa3e20873d0afd90bed",
+      "asset_sha256": "6bc78bf4f6ee1dfa940b525fd77de0770eb6ce53fef4f5e1afabd894b1c33f54",
+      "profile_sha256": "b93c4bb877f7d4c21bbd2bcbd8dbcdac51fc4ca3e25adf418940b7ff010717bc",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "fe25500c-a7b2-4fa8-a427-10ea693e38f1",
+      "name": "Toonkor · tkr103",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        300,
+        150
+      ],
+      "watermark_sha256": "be3e34616ff8e4f8e7408bbc09a170c418b1a0aa3bc950172d09539b945fc78d",
+      "asset_sha256": "68e4246d23dda378d1ba7e4b643b30f2655affec00385bc20c6c1933e77d6ce8",
+      "profile_sha256": "63270a92de2196c44c27ec3516fba0b04b9306bf955ceb42b4c01683da822c42",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "dda2c055-0e9a-4e5e-ae2b-6956c79c9400",
+      "name": "Toonkor · tkr108",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        422,
+        209
+      ],
+      "watermark_sha256": "94dc2e98ecc248dbdf78bab87dbd12a625ca9e087083e05b9ae75aa757936222",
+      "asset_sha256": "d50db57355417f737f4ba1e1d17b034320c3217e0238163ed62cc6024e1e1265",
+      "profile_sha256": "2bd194e5f60f1b4a678bcf6191e00696946894252ce3826607b7c771d4c14514",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "1e923c1e-c754-4c58-a68a-cd81aca5f4fb",
+      "name": "Toonkor · tkr111",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        433,
+        209
+      ],
+      "watermark_sha256": "f2ab5a16ca082494beb4891633c030db02a0e3d6bab555d1088c6e3411e28558",
+      "asset_sha256": "0af764d7bd14f13acb2cabac780375cc93056399154f807181c0eb0a8102884a",
+      "profile_sha256": "d351ce2b7966a018fab4a4723abbcf679922cc2505398c84ab89304a31ff48e9",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "a0a8a8a8-b611-4a05-b0df-9331b7099bf3",
+      "name": "Toonkor · tkr126",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        449,
+        209
+      ],
+      "watermark_sha256": "e84bcee8873081c9d21ca0acacb11192e0de8d89a1e5439b87e13449c507249b",
+      "asset_sha256": "969028e7c79bcf5e77a600d3911170d4eecf9b8d4b6940d1609b94a3b52c9aaa",
+      "profile_sha256": "e09e3d83701bd3e968ece0e0c33a62397b4d9e94b8885f24b098f7a8a8ccf466",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "20950587-b09e-4e05-9f96-d019f43b6f37",
+      "name": "Toonkor · tkr129",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        435,
+        223
+      ],
+      "watermark_sha256": "1a40406bdeb8fc12f00d6d02a64f19fe2e5e30818c46642ec50469d4f5bb4a3b",
+      "asset_sha256": "c241469fecf8ba7850505655d27f2e4015be77152eadf54c1c538b625f554f99",
+      "profile_sha256": "1a25b4d45d8457bc059f7eb3548703dc1c16f39d7118f43c55cb4efc868ef5fe",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "5786f946-cc10-4e2c-8a8c-774c27c1bcb6",
+      "name": "Toonkor · tkr175+wb-as",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        720,
+        221
+      ],
+      "watermark_sha256": "8e984c3bc46ace5d90b309b5cfa2bc9479c7fd90bb7eb287d626b4a5e63ea485",
+      "asset_sha256": "18b64aa96157aafa6ae5a6d2189b66566843978f303ed24d859ce7fdc4967c79",
+      "profile_sha256": "7f019eefd90e278794259d7ed7d5e345265f4c9651eb1bb225a9115140903ccb",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "a7e70fb0-aef8-4d82-b091-8903d96ff997",
+      "name": "Toonkor · tkr3",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        372,
+        109
+      ],
+      "watermark_sha256": "2fd9468d83c346b4cf6875a79cd363a3eacac681576418902895639298d4182d",
+      "asset_sha256": "f67d02abf95b0620e9790ebae1033853b9eba98ee85b1a9515c564325cda594a",
+      "profile_sha256": "4f763f81c0cfaea8458663d99652f25053b644f19a8cd152e5deb155ca68f6ec",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "3a8741dd-8774-48be-879f-46a776dcd0d3",
+      "name": "Toonkor · wb-as 4410 1",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        367,
+        175
+      ],
+      "watermark_sha256": "fd0a2ed23b69cb0ab2a0c16bb2e0ecd47a0b2951fa0be1ec52d767bac8342695",
+      "asset_sha256": "5fb213318631eeb27c2318aff86c550c3b8c338e7b7d85a5878dd28863cce24d",
+      "profile_sha256": "1c098639056843a0da00b2708e33bbcb90ec0b3ac547a8ccfe8b879d5d797a58",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "12c145f3-6158-4308-b421-094f228e8844",
+      "name": "Toonkor · wb-as 4410 2",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        347,
+        119
+      ],
+      "watermark_sha256": "a2443f8ae14508373153483006005f01f4ea37555aa853b8cc0c397d18426c42",
+      "asset_sha256": "21214986207d83035b3325fb0b852d280625e49d8c3dc53b308e468a8bc2a96c",
+      "profile_sha256": "ad34ae0c9a5d9d91efab5a8fea50b91a93a8fcf706899059f7f7d1b7c70f4ca0",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "b017fdee-3533-4571-8130-d634f1785f10",
+      "name": "Toonkor · wb-as 4410 3",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        344,
+        121
+      ],
+      "watermark_sha256": "4cbffc08d1007432c2e2bc14ee0b27b463d6fd2179860b851624f4d5ec1c54c7",
+      "asset_sha256": "bf5a1e07bf3a27e1af535d2b3ed0abbde1bb371e7865e8f87fc8f894f56456c7",
+      "profile_sha256": "0c77774e158661b543c79d776643a0c9bcd9dd1558f7cece8d20e05e487c1137",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "c097c8f1-880b-4d99-9b01-4c0125605951",
+      "name": "Toonkor · wn-oy 4410 1",
+      "updated_at": "2026-11-15T19:36:16Z",
+      "dimensions": [
+        386,
+        181
+      ],
+      "watermark_sha256": "9b2c0e39d9f0a551ef9655f3796881482cbc611ff4451a63656e06a5da79cf50",
+      "asset_sha256": "a4876dc950f2f767bc3f6505c03b0435487ecc0d8c032b71fd3b41aa740675b2",
+      "profile_sha256": "704665eee97421811de22e064388c786dd5a01e25ff3f67fdfe9b583a808e01c",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "887b933d-e74b-46c2-9723-b81bf25f9c75",
+      "name": "Xtoon",
+      "updated_at": "2026-11-15T19:36:01Z",
+      "dimensions": [
+        172,
+        91
+      ],
+      "watermark_sha256": "05a98b6ef21bcc64ad504471728785d0c3db92fdcfc947cd59860d7dad2e113b",
+      "asset_sha256": "d906a5ff6ea9e568fc693d36c7db2b4b4538766bbd5dfa7ac9cdf95fb3cefdaa",
+      "profile_sha256": "4fbb3a431d84cc02a55f3d66873ab26ad018a7d0929e32015b990f4e3dc52cf3",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "93ee08b0-c291-40b5-8650-2d1919d39044",
+      "name": "Xtoon (marca grande, páginas 720px)",
+      "updated_at": "2026-11-15T19:36:01Z",
+      "dimensions": [
+        174,
+        66
+      ],
+      "watermark_sha256": "f6b78e9fe22c2491ba83113a35ddf72520d126194e322d48b356e8a7f76ea441",
+      "asset_sha256": "c84356dbf00530ea748db7db6a108a85fd79ff4e235fb2e43b0a9b9a4be7f165",
+      "profile_sha256": "5a2fd6632a95b4be649f1e5509a0a289d63959924f8ffda18de6443141b2d3b4",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "b48c7938-3417-4c9a-b7b7-862aa7694d9a",
+      "name": "Xtoon (marca pequena, páginas 720px)",
+      "updated_at": "2026-11-15T19:36:01Z",
+      "dimensions": [
+        89,
+        37
+      ],
+      "watermark_sha256": "bc42fb24b46bd5ec70ce7bbc9b45fabbeec6517ba967056f55a7356fea0b88e5",
+      "asset_sha256": "81c50884dd3c3847bed22150ab08d405b162091d47f9193aa67cd2e1fa8fceca",
+      "profile_sha256": "d164de00985d7e3d09f725fc230eb9e091d49eb48de55c50304d54f8a1e4b765",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "4f054209-210a-4ae8-a265-af8866373d7e",
+      "name": "Xtoon grande · empilhada (3)",
+      "updated_at": "2026-11-22T15:59:28Z",
+      "dimensions": [
+        719,
+        411
+      ],
+      "watermark_sha256": "00c99a9153f06497cb998222091c82e4a587cd9e2fb629194c090eb2f8d28beb",
+      "asset_sha256": "2c8ed79e3a3609bf31719001c273536c2fdc4707e3e09992ed3385ab1aff479a",
+      "profile_sha256": "36f5922f20095a1606f96c9c1098eca11d828909663a1dc6068843a731648141",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "99a13966-9096-4592-ac91-8048b240f6dc",
+      "name": "Xtoon grande · empilhada (4 · 800px)",
+      "updated_at": "2026-12-05T03:52:13Z",
+      "dimensions": [
+        793,
+        460
+      ],
+      "watermark_sha256": "bef0cd7dfa41e8ca56e08cd6e6726b6b9d0ac3396a25051ea29db5f32002e7d7",
+      "asset_sha256": "968486d3d741c929e1839e0033b21426b5457fb2929f8ba048f0662dba270194",
+      "profile_sha256": "296cccaa27df63a744b933b621e6e5c99e3c5db137fe434e7a4d593bb2953688",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "17af239d-df91-4389-98d5-975d5b9113f7",
+      "name": "Xtoon grande · empilhada (4)",
+      "updated_at": "2026-11-22T15:59:28Z",
+      "dimensions": [
+        714,
+        414
+      ],
+      "watermark_sha256": "aed76c332b2a5db12dbedc0825f0df93cc0abaf5bc5ae53bac1318948c3c37eb",
+      "asset_sha256": "590401ee89dde6f0ac1de8c30a4e0cc300d098254819644fd46784c635b3fad7",
+      "profile_sha256": "e497780ce840687375b59f79bc71c46fc706b8cf85ebf48d323e96e57e81695a",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "7786a532-28e9-4a4e-b2fe-5ce1a96980b5",
+      "name": "Xtoon grande · uma linha (3)",
+      "updated_at": "2026-11-22T15:59:27Z",
+      "dimensions": [
+        720,
+        199
+      ],
+      "watermark_sha256": "5376a00fb7ec03ee1392f5e1499cc2845ff43b742b544c910b7595d807c3479e",
+      "asset_sha256": "9fb61b423ef069255d0e63f3e913fa51de8cb9207e2a7d116ca82e7298d3cbc4",
+      "profile_sha256": "c4a64a731866ff06f5c2b0ab85d49693ad6718a6960f944d8dfd1e600b3a77e2",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "9d9ea5bd-bc2f-49a5-989c-88d852834cce",
+      "name": "Xtoon grande · uma linha (4 · 800px)",
+      "updated_at": "2026-12-05T03:52:13Z",
+      "dimensions": [
+        800,
+        233
+      ],
+      "watermark_sha256": "2d522d2f63836af05a8d467c0c2059697199dbf7a864b3911db7c0c228da70f8",
+      "asset_sha256": "0bfb44d4a3c5db39b70f16439fbe50f79e6b60b16cfc4550eb250854fd0516ff",
+      "profile_sha256": "016975e8e1ec79b5487fe247373ec0f95c5cda23291f4ef117d9dddd2b1df17a",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "d49ea13b-9875-4801-8adb-84bb4ffcf803",
+      "name": "Xtoon grande · uma linha (4)",
+      "updated_at": "2026-11-22T15:59:27Z",
+      "dimensions": [
+        720,
+        210
+      ],
+      "watermark_sha256": "c89a39335522cd99a6d5920733bf5fcb8e628095409a8f08aebd63ce665dad57",
+      "asset_sha256": "97ff12e73580dc644815b2f6c6973ea78606b09be2ebee8b43977f6c1ef48761",
+      "profile_sha256": "8e047185cd8784fc56fb29d51695880aa48d93675cae54cb6f07d41e27afbacf",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "ef24a5de-9022-4752-8733-46526dca22cc",
+      "name": "Xtoon · 800px (pequena)",
+      "updated_at": "2026-12-05T03:52:13Z",
+      "dimensions": [
+        129,
+        68
+      ],
+      "watermark_sha256": "98408c028b74ae62dbdbae5b96e1269eb529d485ad059a28b2b30bf2700039e6",
+      "asset_sha256": "7593a2ba1fdf89c6bdacbd24b2b249291276141ec8e6989f3bb404e6da4b059d",
+      "profile_sha256": "7ab8927af83be37fbb510064468486eb4862840abf7086af2c2e9733f04819af",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "6fdfd6af-c755-4ff1-8f72-28e8de78d292",
+      "name": "Xtoon · banner topo (5 · 800px)",
+      "updated_at": "2026-12-05T03:52:13Z",
+      "dimensions": [
+        800,
+        211
+      ],
+      "watermark_sha256": "7a087f65749f00296a1368f171d7ae50f5a5288242f941a10bc434d0c00c5461",
+      "asset_sha256": "a32f915fa32d89e25471ffb05b946a3e656b6a7ce104ac3524cb109fad3c5e21",
+      "profile_sha256": "36bc624a301cca25dd3e507735a6396bc07663d5db0bfee39fb39b1111a67fc8",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "c615ed1b-6baf-4843-b891-e353031cd9a4",
+      "name": "Xtoon · banner topo (5)",
+      "updated_at": "2026-11-24T13:43:52Z",
+      "dimensions": [
+        720,
+        190
+      ],
+      "watermark_sha256": "30ee5365660e989d741267ae189502a710975d878de4073b3d973cf6f8b9290b",
+      "asset_sha256": "26099386d8e4670c47a252aedcdeecee6f9136e68a14c886da7cdef0c683e4c9",
+      "profile_sha256": "02933ec52629e94e880af379a5022615271fefd9a28d6fe80cc8ceecc5d5de95",
+      "min_app_version": "1.0.0"
+    }
+  ]
+}
